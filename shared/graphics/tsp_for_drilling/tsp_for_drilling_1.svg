@@ -1,0 +1,1351 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="422pt"
+   height="439pt"
+   viewBox="0 0 422 439"
+   version="1.1"
+   id="svg144"
+   sodipodi:docname="tsp_for_drilling_1.svg"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview144"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="pt"
+     inkscape:zoom="0.2428125"
+     inkscape:cx="-628.05663"
+     inkscape:cy="-492.14929"
+     inkscape:window-width="1861"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg144" />
+  <defs
+     id="defs24">
+    <pattern
+       inkscape:collect="always"
+       xlink:href="#brushed"
+       id="pattern214"
+       patternTransform="scale(1)" />
+    <linearGradient
+       id="bg"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="1">
+      <stop
+         offset="0"
+         stop-color="#ffffff"
+         id="stop1" />
+      <stop
+         offset="1"
+         stop-color="#eaf0f8"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       id="metal"
+       x1="101.12185"
+       y1="242.74368"
+       x2="513.60065"
+       y2="655.22247"
+       gradientTransform="matrix(0.97605016,0,0,1.0245375,-91.304221,-245.18464)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#f8fafc"
+         id="stop3" />
+      <stop
+         offset="0.45"
+         stop-color="#cbd5e1"
+         id="stop4" />
+      <stop
+         offset="0.7"
+         stop-color="#e2e8f0"
+         id="stop5" />
+      <stop
+         offset="1"
+         stop-color="#94a3b8"
+         id="stop6" />
+    </linearGradient>
+    <linearGradient
+       id="metalEdge"
+       x1="0"
+       y1="0"
+       x2="0"
+       y2="1">
+      <stop
+         offset="0"
+         stop-color="#94a3b8"
+         id="stop7" />
+      <stop
+         offset="1"
+         stop-color="#475569"
+         id="stop8" />
+    </linearGradient>
+    <linearGradient
+       id="clampMetal"
+       x1="0"
+       y1="0"
+       x2="0"
+       y2="1">
+      <stop
+         offset="0"
+         stop-color="#64748b"
+         id="stop9" />
+      <stop
+         offset="0.45"
+         stop-color="#334155"
+         id="stop10" />
+      <stop
+         offset="1"
+         stop-color="#0f172a"
+         id="stop11" />
+    </linearGradient>
+    <linearGradient
+       id="drillMetal"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0">
+      <stop
+         offset="0"
+         stop-color="#475569"
+         id="stop12" />
+      <stop
+         offset="0.32"
+         stop-color="#f8fafc"
+         id="stop13" />
+      <stop
+         offset="0.62"
+         stop-color="#94a3b8"
+         id="stop14" />
+      <stop
+         offset="1"
+         stop-color="#1e293b"
+         id="stop15" />
+    </linearGradient>
+    <radialGradient
+       id="bore"
+       cx="0.34999999"
+       cy="0.30000001"
+       r="0.75">
+      <stop
+         offset="0"
+         stop-color="#64748b"
+         id="stop16" />
+      <stop
+         offset="0.5"
+         stop-color="#1e293b"
+         id="stop17" />
+      <stop
+         offset="1"
+         stop-color="#020617"
+         id="stop18" />
+    </radialGradient>
+    <pattern
+       id="grid"
+       width="32"
+       height="32"
+       patternUnits="userSpaceOnUse">
+      <path
+         d="M 32 0 L 0 0 0 32"
+         fill="none"
+         stroke="#cbd5e1"
+         stroke-width="0.8"
+         opacity="0.55"
+         id="path18" />
+    </pattern>
+    <pattern
+       id="brushed"
+       width="12"
+       height="8"
+       patternUnits="userSpaceOnUse">
+      <path
+         d="M 0 1 H 12 M 0 5 H 12"
+         fill="none"
+         stroke="#64748b"
+         stroke-width="0.35"
+         opacity="0.28"
+         id="path19" />
+    </pattern>
+    <marker
+       id="arrowBlue"
+       viewBox="0 0 10 10"
+       refX="9"
+       refY="5"
+       markerWidth="7"
+       markerHeight="7"
+       orient="auto">
+      <path
+         d="M 0,0 10,5 0,10 Z"
+         fill="#0b57c7"
+         id="path20" />
+    </marker>
+    <marker
+       id="arrowPurple"
+       viewBox="0 0 10 10"
+       refX="9"
+       refY="5"
+       markerWidth="7"
+       markerHeight="7"
+       orient="auto">
+      <path
+         d="M 0,0 10,5 0,10 Z"
+         fill="#6a00cc"
+         id="path21" />
+    </marker>
+    <marker
+       id="arrowAmber"
+       viewBox="0 0 10 10"
+       refX="9"
+       refY="5"
+       markerWidth="7"
+       markerHeight="7"
+       orient="auto">
+      <path
+         d="M 0,0 10,5 0,10 Z"
+         fill="#d97706"
+         id="path22" />
+    </marker>
+    <marker
+       id="arrowAmberSmall"
+       viewBox="0 0 10 10"
+       refX="9"
+       refY="5"
+       markerWidth="5"
+       markerHeight="5"
+       orient="auto">
+      <path
+         d="M 0,0 10,5 0,10 Z"
+         fill="#d97706"
+         id="path23" />
+    </marker>
+    <marker
+       id="arrowGreen"
+       viewBox="0 0 10 10"
+       refX="9"
+       refY="5"
+       markerWidth="7"
+       markerHeight="7"
+       orient="auto">
+      <path
+         d="M 0,0 10,5 0,10 Z"
+         fill="#00876c"
+         id="path24" />
+    </marker>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#metalEdge"
+       id="linearGradient198"
+       x1="19.517654"
+       y1="3778.1277"
+       x2="19.517654"
+       y2="3849.2642"
+       gradientTransform="matrix(5.6457378,0,0,0.17712477,-91.304221,-245.18464)"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#bore"
+       id="radialGradient198"
+       cx="155.32001"
+       cy="283.76001"
+       r="23.4"
+       fx="155.32001"
+       fy="283.76001"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-91.304221,-245.18464)" />
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#bore"
+       id="radialGradient199"
+       cx="294.42001"
+       cy="262.56"
+       r="27.9"
+       fx="294.42001"
+       fy="262.56"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-91.304221,-245.18464)" />
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#bore"
+       id="radialGradient200"
+       cx="415.92001"
+       cy="314.56"
+       r="20.4"
+       fx="415.92001"
+       fy="314.56"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-91.304221,-245.18464)" />
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#bore"
+       id="radialGradient201"
+       cx="145.02"
+       cy="413.35999"
+       r="24.9"
+       fx="145.02"
+       fy="413.35999"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-91.304221,-245.18464)" />
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#bore"
+       id="radialGradient202"
+       cx="266.22"
+       cy="384.95999"
+       r="18.9"
+       fx="266.22"
+       fy="384.95999"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-91.304221,-245.18464)" />
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#bore"
+       id="radialGradient203"
+       cx="394.42001"
+       cy="452.56"
+       r="27.9"
+       fx="394.42001"
+       fy="452.56"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-91.304221,-245.18464)" />
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#bore"
+       id="radialGradient204"
+       cx="185.62"
+       cy="534.15997"
+       r="21.9"
+       fx="185.62"
+       fy="534.15997"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-91.304221,-245.18464)" />
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#bore"
+       id="radialGradient205"
+       cx="315.01999"
+       cy="553.35999"
+       r="24.9"
+       fx="315.01999"
+       fy="553.35999"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-91.304221,-245.18464)" />
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#bore"
+       id="radialGradient206"
+       cx="446.22"
+       cy="584.96002"
+       r="18.9"
+       fx="446.22"
+       fy="584.96002"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-91.304221,-245.18464)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#clampMetal"
+       id="linearGradient206"
+       x1="246.06306"
+       y1="230.75584"
+       x2="246.06306"
+       y2="276.0809"
+       gradientTransform="matrix(1.1163805,0,0,0.89575194,-97.39902,-148.74805)"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#drillMetal"
+       id="linearGradient207"
+       x1="220.96207"
+       y1="313.8559"
+       x2="247.59692"
+       y2="313.8559"
+       gradientTransform="matrix(1.2805218,0,0,0.78093165,-97.39902,-148.74805)"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#drillMetal"
+       id="linearGradient208"
+       x1="464.93445"
+       y1="165.66872"
+       x2="492.63919"
+       y2="165.66872"
+       gradientTransform="matrix(0.62658367,0,0,1.595956,-97.39902,-148.74805)"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#metalEdge"
+       id="linearGradient209"
+       x1="3056.9656"
+       y1="40.509407"
+       x2="3056.9656"
+       y2="111.54466"
+       gradientTransform="matrix(0.16329919,0,0,6.123729,-91.304221,-245.18464)"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#clampMetal"
+       id="linearGradient210"
+       x1="92.88726"
+       y1="279.08929"
+       x2="92.88726"
+       y2="307.53152"
+       gradientTransform="matrix(1.1110243,0,0,0.90007032,-91.304221,-245.18464)"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#clampMetal"
+       id="linearGradient211"
+       x1="418.71271"
+       y1="279.08929"
+       x2="418.71271"
+       y2="307.53152"
+       gradientTransform="matrix(1.1110243,0,0,0.90007032,-91.304221,-245.18464)"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#clampMetal"
+       id="linearGradient212"
+       x1="418.71271"
+       y1="707.9447"
+       x2="418.71271"
+       y2="736.3869"
+       gradientTransform="matrix(1.1110243,0,0,0.90007032,-91.304221,-245.18464)"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#clampMetal"
+       id="linearGradient213"
+       x1="137.73431"
+       y1="374.03491"
+       x2="137.73431"
+       y2="408.20157"
+       gradientTransform="matrix(0.74926865,0,0,1.3346348,-91.304221,-245.18464)"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#clampMetal"
+       id="linearGradient214"
+       x1="631.54919"
+       y1="374.03491"
+       x2="631.54919"
+       y2="408.20157"
+       gradientTransform="matrix(0.74926865,0,0,1.3346348,-91.304221,-245.18464)"
+       gradientUnits="userSpaceOnUse" />
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath214">
+      <rect
+         x="100"
+         y="250"
+         width="400"
+         height="420"
+         rx="14"
+         id="rect214" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath215">
+      <rect
+         x="100"
+         y="250"
+         width="400"
+         height="420"
+         rx="14"
+         id="rect215" />
+    </clipPath>
+  </defs>
+  <text
+     x="-200.70195"
+     y="-5.3000002"
+     font-family="'DejaVu Sans', Arial, sans-serif"
+     font-size="10.5px"
+     font-weight="bold"
+     fill="#0b57c7"
+     text-anchor="middle"
+     id="text48" />
+  <path
+     d="M 20.695779,424.81536 H 408.69578 l 10,11 H 30.695779 Z"
+     fill="url(#metalEdge)"
+     stroke="#475569"
+     stroke-width="1.6"
+     id="path37"
+     style="fill:url(#linearGradient198)" />
+  <path
+     d="m 408.69578,4.815356 10,10 V 435.81536 l -10,-11 z"
+     fill="url(#metalEdge)"
+     stroke="#475569"
+     stroke-width="1.6"
+     id="path38"
+     style="fill:url(#linearGradient209)" />
+  <rect
+     x="8.695776"
+     y="4.8153591"
+     width="400"
+     height="420"
+     rx="14"
+     fill="url(#metal)"
+     stroke="#475569"
+     stroke-width="2.6"
+     id="rect38"
+     style="fill:url(#metal)" />
+  <rect
+     x="100"
+     y="250"
+     width="400"
+     height="420"
+     fill="url(#brushed)"
+     opacity="0.75"
+     id="rect39"
+     style="fill:url(#pattern214)"
+     clip-path="url(#clipPath215)"
+     transform="translate(-90.804221,-245.18464)" />
+  <path
+     d="M 100,318 H 500 M 100,468 H 500 M 248,250 V 670 M 376,250 v 420"
+     fill="none"
+     stroke="#64748b"
+     stroke-width="0.6"
+     opacity="0.22"
+     id="path39"
+     clip-path="url(#clipPath214)"
+     transform="translate(-95.304221,-245.18464)" />
+  <rect
+     x="16.695776"
+     y="12.815359"
+     width="384"
+     height="404"
+     rx="10"
+     fill="none"
+     stroke="#ffffff"
+     stroke-width="1.8"
+     opacity="0.68"
+     id="rect40" />
+  <rect
+     x="12.695776"
+     y="8.8153591"
+     width="392"
+     height="412"
+     rx="12"
+     fill="none"
+     stroke="#64748b"
+     stroke-width="1"
+     opacity="0.42"
+     id="rect41" />
+  <ellipse
+     cx="70.295784"
+     cy="47.015373"
+     rx="20"
+     ry="18.4"
+     fill="#0f172a"
+     opacity="0.12"
+     id="ellipse41" />
+  <circle
+     cx="68.695778"
+     cy="44.815361"
+     r="20"
+     fill="#e2e8f0"
+     stroke="#94a3b8"
+     stroke-width="1.4"
+     id="circle41" />
+  <circle
+     cx="68.695778"
+     cy="44.815361"
+     r="17.1"
+     fill="#ffffff"
+     stroke="#64748b"
+     stroke-width="1.1"
+     id="circle42" />
+  <circle
+     cx="68.695778"
+     cy="44.815361"
+     r="15"
+     fill="url(#bore)"
+     stroke="#334155"
+     stroke-width="1.2"
+     id="circle43"
+     style="fill:url(#radialGradient198)" />
+  <circle
+     cx="64.195778"
+     cy="40.015373"
+     r="2.7"
+     fill="#cbd5e1"
+     opacity="0.55"
+     id="circle44" />
+  <text
+     x="68.695778"
+     y="18.815359"
+     font-family="'DejaVu Sans', Arial, sans-serif"
+     font-size="10.5px"
+     font-weight="bold"
+     fill="#0b57c7"
+     text-anchor="middle"
+     id="text44">H1</text>
+  <ellipse
+     cx="210.29579"
+     cy="27.015379"
+     rx="23"
+     ry="21.4"
+     fill="#0f172a"
+     opacity="0.12"
+     id="ellipse44" />
+  <circle
+     cx="208.69582"
+     cy="24.815359"
+     r="23"
+     fill="#e2e8f0"
+     stroke="#94a3b8"
+     stroke-width="1.4"
+     id="circle45" />
+  <circle
+     cx="208.69582"
+     cy="24.815359"
+     r="20.1"
+     fill="#ffffff"
+     stroke="#64748b"
+     stroke-width="1.1"
+     id="circle46" />
+  <circle
+     cx="208.69582"
+     cy="24.815359"
+     r="18"
+     fill="url(#bore)"
+     stroke="#334155"
+     stroke-width="1.2"
+     id="circle47"
+     style="fill:url(#radialGradient199)" />
+  <text
+     x="165.69582"
+     y="28.815359"
+     font-family="'DejaVu Sans', Arial, sans-serif"
+     font-size="10.5px"
+     font-weight="bold"
+     fill="#0b57c7"
+     text-anchor="middle"
+     id="text49">H2</text>
+  <ellipse
+     cx="330.29578"
+     cy="77.015373"
+     rx="18"
+     ry="16.4"
+     fill="#0f172a"
+     opacity="0.12"
+     id="ellipse49" />
+  <circle
+     cx="328.6958"
+     cy="74.815361"
+     r="18"
+     fill="#e2e8f0"
+     stroke="#94a3b8"
+     stroke-width="1.4"
+     id="circle49" />
+  <circle
+     cx="328.6958"
+     cy="74.815361"
+     r="15.1"
+     fill="#ffffff"
+     stroke="#64748b"
+     stroke-width="1.1"
+     id="circle50" />
+  <circle
+     cx="328.6958"
+     cy="74.815361"
+     r="13"
+     fill="url(#bore)"
+     stroke="#334155"
+     stroke-width="1.2"
+     id="circle51"
+     style="fill:url(#radialGradient200)" />
+  <circle
+     cx="324.79578"
+     cy="70.615349"
+     r="2.3"
+     fill="#cbd5e1"
+     opacity="0.55"
+     id="circle52" />
+  <text
+     x="328.6958"
+     y="50.815361"
+     font-family="'DejaVu Sans', Arial, sans-serif"
+     font-size="10.5px"
+     font-weight="bold"
+     fill="#0b57c7"
+     text-anchor="middle"
+     id="text52">H3</text>
+  <ellipse
+     cx="60.295784"
+     cy="177.01537"
+     rx="21"
+     ry="19.4"
+     fill="#0f172a"
+     opacity="0.12"
+     id="ellipse52" />
+  <circle
+     cx="58.695778"
+     cy="174.81535"
+     r="21"
+     fill="#e2e8f0"
+     stroke="#94a3b8"
+     stroke-width="1.4"
+     id="circle53" />
+  <circle
+     cx="58.695778"
+     cy="174.81535"
+     r="18.1"
+     fill="#ffffff"
+     stroke="#64748b"
+     stroke-width="1.1"
+     id="circle54" />
+  <circle
+     cx="58.695778"
+     cy="174.81535"
+     r="16"
+     fill="url(#bore)"
+     stroke="#334155"
+     stroke-width="1.2"
+     id="circle55"
+     style="fill:url(#radialGradient201)" />
+  <circle
+     cx="53.89579"
+     cy="169.71535"
+     r="2.9000001"
+     fill="#cbd5e1"
+     opacity="0.55"
+     id="circle56" />
+  <text
+     x="40.695778"
+     y="147.81535"
+     font-family="'DejaVu Sans', Arial, sans-serif"
+     font-size="10.5px"
+     font-weight="bold"
+     fill="#0b57c7"
+     text-anchor="middle"
+     id="text56">H4</text>
+  <ellipse
+     cx="180.29579"
+     cy="147.01537"
+     rx="17"
+     ry="15.4"
+     fill="#0f172a"
+     opacity="0.12"
+     id="ellipse56" />
+  <circle
+     cx="178.69582"
+     cy="144.81535"
+     r="17"
+     fill="#e2e8f0"
+     stroke="#94a3b8"
+     stroke-width="1.4"
+     id="circle57" />
+  <circle
+     cx="178.69582"
+     cy="144.81535"
+     r="14.1"
+     fill="#ffffff"
+     stroke="#64748b"
+     stroke-width="1.1"
+     id="circle58" />
+  <circle
+     cx="178.69582"
+     cy="144.81535"
+     r="12"
+     fill="url(#bore)"
+     stroke="#334155"
+     stroke-width="1.2"
+     id="circle59"
+     style="fill:url(#radialGradient202)" />
+  <circle
+     cx="175.09578"
+     cy="141.01537"
+     r="2.2"
+     fill="#cbd5e1"
+     opacity="0.55"
+     id="circle60" />
+  <text
+     x="169.69582"
+     y="121.81536"
+     font-family="'DejaVu Sans', Arial, sans-serif"
+     font-size="10.5px"
+     font-weight="bold"
+     fill="#0b57c7"
+     text-anchor="middle"
+     id="text60">H5</text>
+  <ellipse
+     cx="310.29578"
+     cy="217.01537"
+     rx="23"
+     ry="21.4"
+     fill="#0f172a"
+     opacity="0.12"
+     id="ellipse60" />
+  <circle
+     cx="308.6958"
+     cy="214.81535"
+     r="23"
+     fill="#e2e8f0"
+     stroke="#94a3b8"
+     stroke-width="1.4"
+     id="circle61" />
+  <circle
+     cx="308.6958"
+     cy="214.81535"
+     r="20.1"
+     fill="#ffffff"
+     stroke="#64748b"
+     stroke-width="1.1"
+     id="circle62" />
+  <circle
+     cx="308.6958"
+     cy="214.81535"
+     r="18"
+     fill="url(#bore)"
+     stroke="#334155"
+     stroke-width="1.2"
+     id="circle63"
+     style="fill:url(#radialGradient203)" />
+  <circle
+     cx="303.29578"
+     cy="209.01537"
+     r="3.2"
+     fill="#cbd5e1"
+     opacity="0.55"
+     id="circle64" />
+  <text
+     x="328.1958"
+     y="185.81535"
+     font-family="'DejaVu Sans', Arial, sans-serif"
+     font-size="10.5px"
+     font-weight="bold"
+     fill="#0b57c7"
+     text-anchor="middle"
+     id="text64">H6</text>
+  <ellipse
+     cx="100.29578"
+     cy="297.01538"
+     rx="19"
+     ry="17.4"
+     fill="#0f172a"
+     opacity="0.12"
+     id="ellipse64" />
+  <circle
+     cx="98.695808"
+     cy="294.81537"
+     r="19"
+     fill="#e2e8f0"
+     stroke="#94a3b8"
+     stroke-width="1.4"
+     id="circle65" />
+  <circle
+     cx="98.695808"
+     cy="294.81537"
+     r="16.1"
+     fill="#ffffff"
+     stroke="#64748b"
+     stroke-width="1.1"
+     id="circle66" />
+  <circle
+     cx="98.695808"
+     cy="294.81537"
+     r="14"
+     fill="url(#bore)"
+     stroke="#334155"
+     stroke-width="1.2"
+     id="circle67"
+     style="fill:url(#radialGradient204)" />
+  <circle
+     cx="94.495796"
+     cy="290.31537"
+     r="2.5"
+     fill="#cbd5e1"
+     opacity="0.55"
+     id="circle68" />
+  <text
+     x="98.695808"
+     y="269.81537"
+     font-family="'DejaVu Sans', Arial, sans-serif"
+     font-size="10.5px"
+     font-weight="bold"
+     fill="#0b57c7"
+     text-anchor="middle"
+     id="text68">H7</text>
+  <ellipse
+     cx="230.29579"
+     cy="317.01538"
+     rx="21"
+     ry="19.4"
+     fill="#0f172a"
+     opacity="0.12"
+     id="ellipse68" />
+  <circle
+     cx="228.69582"
+     cy="314.81537"
+     r="21"
+     fill="#e2e8f0"
+     stroke="#94a3b8"
+     stroke-width="1.4"
+     id="circle69" />
+  <circle
+     cx="228.69582"
+     cy="314.81537"
+     r="18.1"
+     fill="#ffffff"
+     stroke="#64748b"
+     stroke-width="1.1"
+     id="circle70" />
+  <circle
+     cx="228.69582"
+     cy="314.81537"
+     r="16"
+     fill="url(#bore)"
+     stroke="#334155"
+     stroke-width="1.2"
+     id="circle71"
+     style="fill:url(#radialGradient205)" />
+  <circle
+     cx="223.89583"
+     cy="309.71539"
+     r="2.9000001"
+     fill="#cbd5e1"
+     opacity="0.55"
+     id="circle72" />
+  <text
+     x="255.4512"
+     y="294.08752"
+     font-family="'DejaVu Sans', Arial, sans-serif"
+     font-size="10.5px"
+     font-weight="bold"
+     fill="#0b57c7"
+     text-anchor="middle"
+     id="text72">H8</text>
+  <ellipse
+     cx="360.29578"
+     cy="347.01538"
+     rx="17"
+     ry="15.4"
+     fill="#0f172a"
+     opacity="0.12"
+     id="ellipse72" />
+  <circle
+     cx="358.6958"
+     cy="344.81537"
+     r="17"
+     fill="#e2e8f0"
+     stroke="#94a3b8"
+     stroke-width="1.4"
+     id="circle73" />
+  <circle
+     cx="358.6958"
+     cy="344.81537"
+     r="14.1"
+     fill="#ffffff"
+     stroke="#64748b"
+     stroke-width="1.1"
+     id="circle74" />
+  <circle
+     cx="358.6958"
+     cy="344.81537"
+     r="12"
+     fill="url(#bore)"
+     stroke="#334155"
+     stroke-width="1.2"
+     id="circle75"
+     style="fill:url(#radialGradient206)" />
+  <circle
+     cx="355.09576"
+     cy="341.01538"
+     r="2.2"
+     fill="#cbd5e1"
+     opacity="0.55"
+     id="circle76" />
+  <text
+     x="358.6958"
+     y="321.81537"
+     font-family="'DejaVu Sans', Arial, sans-serif"
+     font-size="10.5px"
+     font-weight="bold"
+     fill="#0b57c7"
+     text-anchor="middle"
+     id="text76">H9</text>
+  <rect
+     x="12.695776"
+     y="8.8153591"
+     width="30"
+     height="24"
+     rx="6"
+     fill="#0f172a"
+     opacity="0.18"
+     id="rect76" />
+  <rect
+     x="12.695776"
+     y="6.8153591"
+     width="30"
+     height="24"
+     rx="6"
+     fill="url(#clampMetal)"
+     stroke="#1e293b"
+     stroke-width="1.6"
+     id="rect77"
+     style="fill:url(#linearGradient210)" />
+  <rect
+     x="15.695776"
+     y="22.815359"
+     width="24"
+     height="8"
+     rx="3"
+     fill="#cbd5e1"
+     stroke="#64748b"
+     stroke-width="1.1"
+     id="rect78" />
+  <circle
+     cx="27.695776"
+     cy="16.915373"
+     r="7"
+     fill="#e2e8f0"
+     stroke="#1e293b"
+     stroke-width="1.5"
+     id="circle78" />
+  <circle
+     cx="27.695776"
+     cy="16.915373"
+     r="2.0999999"
+     fill="#64748b"
+     id="circle79" />
+  <path
+     d="m 16.695779,9.815356 h 22"
+     stroke="#94a3b8"
+     stroke-width="1"
+     opacity="0.7"
+     id="path79" />
+  <rect
+     x="374.6958"
+     y="8.8153591"
+     width="30"
+     height="24"
+     rx="6"
+     fill="#0f172a"
+     opacity="0.18"
+     id="rect79" />
+  <rect
+     x="374.6958"
+     y="6.8153591"
+     width="30"
+     height="24"
+     rx="6"
+     fill="url(#clampMetal)"
+     stroke="#1e293b"
+     stroke-width="1.6"
+     id="rect80"
+     style="fill:url(#linearGradient211)" />
+  <rect
+     x="377.6958"
+     y="22.815359"
+     width="24"
+     height="8"
+     rx="3"
+     fill="#cbd5e1"
+     stroke="#64748b"
+     stroke-width="1.1"
+     id="rect81" />
+  <circle
+     cx="389.6958"
+     cy="16.915373"
+     r="7"
+     fill="#e2e8f0"
+     stroke="#1e293b"
+     stroke-width="1.5"
+     id="circle81" />
+  <circle
+     cx="389.6958"
+     cy="16.915373"
+     r="2.0999999"
+     fill="#64748b"
+     id="circle82" />
+  <path
+     d="m 378.69578,9.815356 h 22"
+     stroke="#94a3b8"
+     stroke-width="1"
+     opacity="0.7"
+     id="path82" />
+  <rect
+     x="12.695776"
+     y="256.81537"
+     width="24"
+     height="44"
+     rx="6"
+     fill="#0f172a"
+     opacity="0.18"
+     id="rect82" />
+  <rect
+     x="12.695776"
+     y="254.81535"
+     width="24"
+     height="44"
+     rx="6"
+     fill="url(#clampMetal)"
+     stroke="#1e293b"
+     stroke-width="1.6"
+     id="rect83"
+     style="fill:url(#linearGradient213)" />
+  <rect
+     x="15.695776"
+     y="290.81537"
+     width="18"
+     height="8"
+     rx="3"
+     fill="#cbd5e1"
+     stroke="#64748b"
+     stroke-width="1.1"
+     id="rect84" />
+  <circle
+     cx="24.695776"
+     cy="273.31537"
+     r="5.8000002"
+     fill="#e2e8f0"
+     stroke="#1e293b"
+     stroke-width="1.5"
+     id="circle84" />
+  <circle
+     cx="24.695776"
+     cy="273.31537"
+     r="2.0999999"
+     fill="#64748b"
+     id="circle85" />
+  <path
+     d="m 16.695779,257.81536 h 16"
+     stroke="#94a3b8"
+     stroke-width="1"
+     opacity="0.7"
+     id="path85" />
+  <rect
+     x="382.6958"
+     y="256.81537"
+     width="24"
+     height="44"
+     rx="6"
+     fill="#0f172a"
+     opacity="0.18"
+     id="rect85" />
+  <rect
+     x="382.6958"
+     y="254.81535"
+     width="24"
+     height="44"
+     rx="6"
+     fill="url(#clampMetal)"
+     stroke="#1e293b"
+     stroke-width="1.6"
+     id="rect86"
+     style="fill:url(#linearGradient214)" />
+  <rect
+     x="385.6958"
+     y="290.81537"
+     width="18"
+     height="8"
+     rx="3"
+     fill="#cbd5e1"
+     stroke="#64748b"
+     stroke-width="1.1"
+     id="rect87" />
+  <circle
+     cx="394.6958"
+     cy="273.31537"
+     r="5.8000002"
+     fill="#e2e8f0"
+     stroke="#1e293b"
+     stroke-width="1.5"
+     id="circle87" />
+  <circle
+     cx="394.6958"
+     cy="273.31537"
+     r="2.0999999"
+     fill="#64748b"
+     id="circle88" />
+  <path
+     d="m 386.69578,257.81536 h 16"
+     stroke="#94a3b8"
+     stroke-width="1"
+     opacity="0.7"
+     id="path88" />
+  <rect
+     x="374.6958"
+     y="394.81537"
+     width="30"
+     height="24"
+     rx="6"
+     fill="#0f172a"
+     opacity="0.18"
+     id="rect88" />
+  <rect
+     x="374.6958"
+     y="392.81537"
+     width="30"
+     height="24"
+     rx="6"
+     fill="url(#clampMetal)"
+     stroke="#1e293b"
+     stroke-width="1.6"
+     id="rect89"
+     style="fill:url(#linearGradient212)" />
+  <rect
+     x="377.6958"
+     y="408.81537"
+     width="24"
+     height="8"
+     rx="3"
+     fill="#cbd5e1"
+     stroke="#64748b"
+     stroke-width="1.1"
+     id="rect90" />
+  <circle
+     cx="389.6958"
+     cy="402.91534"
+     r="7"
+     fill="#e2e8f0"
+     stroke="#1e293b"
+     stroke-width="1.5"
+     id="circle90" />
+  <circle
+     cx="389.6958"
+     cy="402.91534"
+     r="2.0999999"
+     fill="#64748b"
+     id="circle91" />
+  <path
+     d="m 378.69578,395.81536 h 22"
+     stroke="#94a3b8"
+     stroke-width="1"
+     opacity="0.7"
+     id="path91" />
+  <rect
+     x="27.695776"
+     y="353.81537"
+     width="22"
+     height="22"
+     rx="4"
+     fill="#d3e1f5"
+     stroke="#0b57c7"
+     stroke-width="2.4"
+     id="rect100" />
+  <text
+     x="56.695778"
+     y="368.81537"
+     font-family="'DejaVu Sans', Arial, sans-serif"
+     font-size="11px"
+     font-weight="bold"
+     fill="#0b57c7"
+     text-anchor="start"
+     id="text100">home</text>
+  <g
+     id="g4"
+     transform="translate(-168.9052,246.56341)">
+    <rect
+       x="178.60101"
+       y="59.251953"
+       width="48"
+       height="38"
+       rx="9"
+       fill="url(#clampMetal)"
+       stroke="#c1121f"
+       stroke-width="2.6"
+       id="rect91"
+       style="fill:url(#linearGradient206)" />
+    <rect
+       x="178.60101"
+       y="89.251953"
+       width="48"
+       height="8"
+       rx="3"
+       fill="#c1121f"
+       opacity="0.9"
+       id="rect94" />
+    <g
+       id="g3">
+      <circle
+         cx="197.20099"
+         cy="115.45197"
+         r="3.2"
+         fill="#cbd5e1"
+         opacity="0.55"
+         id="circle48" />
+      <rect
+         x="183.60101"
+         y="63.251953"
+         width="38"
+         height="5"
+         rx="2.5"
+         fill="#cbd5e1"
+         opacity="0.75"
+         id="rect92" />
+      <rect
+         x="183.60101"
+         y="84.251953"
+         width="38"
+         height="4"
+         rx="2"
+         fill="#020617"
+         opacity="0.8"
+         id="rect93" />
+      <path
+         d="m 186.60098,97.251953 h 32 l -3,18.999997 h -26 z"
+         fill="url(#drillMetal)"
+         stroke="#1e293b"
+         stroke-width="1.8"
+         id="path94"
+         style="fill:url(#linearGradient207)" />
+      <path
+         d="m 190.60098,102.25195 h 24 m -24,6 h 24 m -24,6 h 24"
+         fill="none"
+         stroke="#475569"
+         stroke-width="1"
+         opacity="0.85"
+         id="path95" />
+      <path
+         d="m 194.60098,116.25195 h 16 l -4,32 -4,10 -4,-10 z"
+         fill="url(#drillMetal)"
+         stroke="#1e293b"
+         stroke-width="1.2"
+         id="path96"
+         style="fill:url(#linearGradient208)" />
+      <path
+         d="m 196.60098,119.25195 c 12,3 0,7 12,10 -12,3 0,7 -12,10 12,3 0,7 12,10 l -6,8"
+         fill="none"
+         stroke="#f8fafc"
+         stroke-width="2"
+         stroke-linecap="round"
+         id="path97" />
+      <path
+         d="m 208.60098,119.25195 c -12,3 0,7 -12,10 12,3 0,7 12,10 -12,3 0,7 -12,10 l 6,8"
+         fill="none"
+         stroke="#475569"
+         stroke-width="1.8"
+         stroke-linecap="round"
+         id="path98" />
+      <path
+         d="m 171.60098,77.251953 q 7,-12 21,-12"
+         fill="none"
+         stroke="#d97706"
+         stroke-width="2.4"
+         stroke-linecap="round"
+         marker-end="url(#arrowAmberSmall)"
+         id="path99" />
+    </g>
+    <path
+       d="m 233.60098,77.251953 q -7,-12 -21,-12"
+       fill="none"
+       stroke="#d97706"
+       stroke-width="2.4"
+       stroke-linecap="round"
+       marker-end="url(#arrowAmberSmall)"
+       id="path100" />
+  </g>
+</svg>

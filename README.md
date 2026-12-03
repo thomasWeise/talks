@@ -32,17 +32,17 @@ When we compare multiple sets of data we need to do multiple tests, which means 
 We also notice that comparing results gathered at some point in time using tests is not necessarily sufficient, because optimization algorithms are often anytime algorithms.
 At some early time, algorithm&nbsp;*A* may be better, while at another time, algorithm&nbsp;*B* may be better.
 Curves describing the whole runtime progress of algorithms are therefore useful tools.
-We conclude the talke with some recommendations to avoid pitfalls and on what is considered cheating in experimentation with optimization methods.
+We conclude the talk with some recommendations to avoid pitfalls and on what is considered cheating in experimentation with optimization methods.
 
 
 ### 2.2. Frequency Fitness Assignment
-**[Frequency Fitness Assignment](https://thomasweise.github.io/talks/ffa.pdf):**&nbsp;(FFA, <span style="color:gray;font-size:90%">频率适应度分配</span>) is a novel approach to metaheuristic optimization.
+**[Frequency Fitness Assignment](https://thomasweise.github.io/talks/ffa.pdf):**&nbsp;([FFA](/research/areas/ffa), <span style="color:gray;font-size:90%">频率适应度分配</span>) is a novel approach to metaheuristic optimization.
 Optimization problems are situations where we have to pick one of many possible choices and want to do this in such a way that we reach a pre-defined goal at a minimum cost.
-Classical optimization problems include the Traveling Salesperson Problem, the Maximum Satisfiability Problem&nbsp;(MaxSAT), and the Bin Packing problem, for example.
+Classical optimization problems include the [Traveling Salesperson Problem](/research/areas/tsp), the Maximum Satisfiability Problem&nbsp;(MaxSAT), and the [Bin Packing](/research/areas/packing) problem, for example.
 Many of these problems are NP-hard and solving them to optimality would require exponential runtime in the worst case.
 Therefore, metaheuristic algorithms have been developed that can deliver good (but not necessarily optimal) solutions in acceptable runtime.
 Examples for classical metaheuristics are the (1+1)&nbsp;EA, Simulated Annealing&nbsp;(SA), and the Standard Genetic Algorithm&nbsp;(SGA).
-Since we want that such algorithms should behave the same in both quick benchmarking experiments and in practical application, we would like them to exhibit invariance properties.
+Since we want that such algorithms should behave the same in both quick [benchmarking experiments](/research/areas/benchmarking) and in practical application, we would like them to exhibit invariance properties.
 Whereas the (1+1)&nbsp;EA is invariant under all order-preserving transformations of the objective function value, SA is not invariant under scaling of the objective function and the SGA is not invariant under translations of the objective function.
 Frequency Fitness Assignment&nbsp;(FFA) is an algorithm module that can be plugged into existing algorithms and makes them invariant under all injective transformations of the objective function value&nbsp;(which goes far beyond order-preserving transformations).
 We plug FFA into the (1+1)&nbsp;EA.
@@ -68,8 +68,8 @@ Metaheuristics are then presented as a very wide algorithm family that deals wit
 They commonly do so in a cycle of trial and error, where new solutions are sampled and better discovered solutions are remembered.
 We briefly present a few basic metaheuristics.
 Then we move on to different problem domains.
-We then step-by-step define a set of different discrete and combinatorial problems, show the common benchmark instances of these problems, and discuss baseline and state-of-the-art algorithms.
-We look at discrete benchmark functions, at the search for Low-Autocorrelation Binary Sequences, the Maximum Satisfiability Problem, the Traveling Salesperson Problem, the Quadratic Assignment Problem, the Job Shop Scheduling Problem, and two-dimensional bin packing.
+We then step-by-step define a set of different discrete and combinatorial problems, show the common [benchmark](/research/areas/benchmarking) instances of these problems, and discuss baseline and state-of-the-art algorithms.
+We look at discrete benchmark functions, at the search for Low-Autocorrelation Binary Sequences, the Maximum Satisfiability Problem, the [Traveling Salesperson Problem](/research/areas/tsp), the Quadratic Assignment Problem, the [Job Shop Scheduling Problem](/research/areas/scheduling), and two-dimensional [bin packing](/research/areas/packing).
 This survey should give a good impression on the state of the field and maybe serve as inspiration to explore it more.
 A huge amount of references, definitions, glossary terms, and links are provided.
 *If you have any suggestions for updates of the SOTA of some of the fields, let me know.* 
@@ -82,12 +82,12 @@ It implements many of the basic metaheuristic algorithms as well as some experim
 Moreover, it also provides the tools to statistically evaluate the experimental results and to plot various diagrams.
 This is free open source software that can be installed via `pip install moptipy`.
 It ships with many examples.
-The additional package [`moptipyapps`](https://thomasweise.github.io/moptipyapps) provides search spaces and operators for many well-known optimization problems, such as the Quadratic Assignment Problem&nbsp;(QAP), the Traveling Salesperson Problem&nbsp;(TSP), the Traveling Tournament Problem&nbsp;(TTP), or the two-dimensional bin packing task, complementing the domains already built into `moptipy`, namely the Job Shop Scheduling Problem&nbsp;(JSSP) and discrete benchmark functions.
+The additional package [`moptipyapps`](https://thomasweise.github.io/moptipyapps) provides search spaces and operators for many well-known optimization problems, such as the Quadratic Assignment Problem&nbsp;(QAP), the Traveling Salesperson Problem&nbsp;([TSP](/research/areas/tsp)), the Traveling Tournament Problem&nbsp;(TTP), or the two-dimensional bin [packing task](/research/areas/packing), complementing the domains already built into `moptipy`, namely the Job Shop Scheduling Problem&nbsp;([JSSP](/research/areas/scheduling)) and discrete [benchmark](/research/areas/benchmarking) functions.
 [not finished]
 
 
 ### 2.6. Frequency Fitness Assignment as Research Direction
-**[Frequency Fitness Assignment as Research Direction](https://thomasweise.github.io/talks/researchDirectionFFA.pdf)** briefly outlines the research direction *Frequency Fitness Assignment*&nbsp(FFA, <span style="color:gray;font-size:90%">频率适应度分配</span>) of our team.
+**[Frequency Fitness Assignment as Research Direction](https://thomasweise.github.io/talks/researchDirectionFFA.pdf)** briefly outlines the research direction *[Frequency Fitness Assignment](/research/areas/ffa)*&nbsp(FFA, <span style="color:gray;font-size:90%">频率适应度分配</span>) of our team.
 It begins by introducing the field of optimization with a particular focus on metaheuristics.
 It then discusses how FFA works and how it can be plugged into metaheuristic optimization algorithms.
 We then show the past achievements resulting from this strand of research before giving pointers to the future tasks and challenges ahead.
@@ -128,10 +128,10 @@ He has authored or co-authored works in journals such as the IEEE&nbsp;Transacti
 Prof.&nbsp;Weise is editorial board member of Applied Soft Computing and reviewer for over 30&nbsp;journals and over 70&nbsp;conferences.
 His book&nbsp;"[Global Optimization Algorithms &mdash; Theory and Application](https://www.researchgate.net/publication/200622167)" has been cited more than 1300&nbsp;times.
 
-The recent works of Prof.&nbsp;Weise focus on [Frequency Fitness Assignment](https://thomasweise.github.io/talks/ffa.pdf)&nbsp;(FFA) and [benchmarking of optimization algorithms](https://thomasweise.github.io/talks/comparingOptimizationAlgorithms.pdf).
+The recent works of Prof.&nbsp;Weise focus on [Frequency Fitness Assignment](/research/areas/ffa)&nbsp;(FFA) and [benchmarking of optimization algorithms](https://thomasweise.github.io/talks/comparingOptimizationAlgorithms.pdf).
 FFA is an algorithm module that creates the strongest invariance property of optimization algorithms with respect to the objective function value possible.
 If we can solve an optimization problem with a certain algorithm, we want that the algorithm  behaves the same, i.e., that it still "works," on a slightly different problem.
-Without such invariance properties, experimental benchmark results would be useless, as they would not
+Without such invariance properties, [experimental benchmark results](/research/areas/benchmarking) would be useless, as they would not
 carry over to the real-world problems we try to solve.
 Good algorithms today offer invariance under scaling and shifting of objective value or even under all order-preserving transformations.
 One major recent academic achievement of Prof.&nbsp;Weise is the development of an optimization approach called Frequency Fitness Assignment&nbsp;(FFA) that is invariant under all injective transformations of the objective function value.
@@ -140,7 +140,7 @@ This is baffling, surprising, and the strongest invariance property ever guarant
 Prof.&nbsp;Weise also showed that the performance an algorithm on the NP-hard MaxSAT problem is improved by FFA and that its average runtime on several benchmark problems can be reduced from exponential to polynomial. 
 
 Besides achievements in fundamental research, Prof.&nbsp;Weise has contributed for many years to the benchmarking of optimization algorithms, documented by first-author articles in Applied Soft Computing and IEEE&nbsp;Computational Intelligence Magazine.
-He was one of the early developers of automated benchmark systems more than a decade ago, which nowadays are used in many fields of optimization and created open source benchmarking systems such as AOAB&nbsp;(for continuous optimization), TSPSuite&nbsp;(for benchmarking algorithms that solve the Traveling Salesperson Problem), the optimizationBenchmarking.org tool suite&nbsp;(for general optimization methods), and the novell [Python](http://thomasweise.github.io/programmingWithPython) experiment execution and evaluation framework [moptipy](https://thomasweise.github.io/moptipy).
+He was one of the early developers of automated benchmark systems more than a decade ago, which nowadays are used in many fields of optimization and created open source benchmarking systems such as AOAB&nbsp;(for continuous optimization), TSPSuite&nbsp;(for benchmarking algorithms that solve the [Traveling Salesperson Problem](/research/areas/tsp)), the optimizationBenchmarking.org tool suite&nbsp;(for general optimization methods), and the novell [Python](http://thomasweise.github.io/programmingWithPython) experiment execution and evaluation framework [moptipy](https://thomasweise.github.io/moptipy).
 
 
 ## 4. License

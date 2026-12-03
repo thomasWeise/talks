@@ -197,7 +197,7 @@
 %
 \item<66-> Usually, it is quite efficient to find shortest paths on maps.%
 %
-\item<67-> If we look for shortest paths that do not visit any node twice, where the edge distances are not negative, where the number of choices per node is limited, and where the graph and path are not too big/long -- then this algorithm is very efficient.%
+%\item<67-> If we look for shortest paths that do not visit any node twice, where the edge distances are not negative, where the number of choices per node is limited, and where the graph and path are not too big/long -- then this algorithm is very efficient.%
 %
 \end{itemize}%
 }}{0.51}{0.1}%075}%
@@ -308,53 +308,62 @@
 \begin{frame}[t]%
 \frametitle{Types of Metaheuristics}%
 %
+\uncover<1,4-7,9-12,14-17,19->{%
 \begin{itemize}%
 %
+\only<-1>{%
 \item We can build many interesting algorithms just using such components~(and sometimes a bit more problem-specific information).
+}%
 %
-\item<2-> (Stochastic) Local Search~(\glsShort{algoSLS}/\glsShort{algoLS})\only<3->{:%
+\item<4-> (Stochastic) Local Search~(\glsShort{algoSLS}/\glsShort{algoLS})\only<5->{:%
 \begin{itemize}%
 \item Keep one solution~$x_c$, sample at least one new solution~$x_n$ from its neighborhood in each step, move to better solutions as discovered.%
 %
-\only<-5>{%
-\item<4-> {\color{green!60!black}Advantage}: Fast (and sometimes simple)%
-\item<5-> {\color{red!60!black}Disadvantage}: May get stuck at a local optimum%
+\only<-7>{%
+\item<6-> {\color{green!60!black}Advantage}: Fast (and sometimes simple)%
+\item<7-> {\color{red!60!black}Disadvantage}: May get stuck at a local optimum%
 }%
 \end{itemize}%
 }%
 %
-\item<6-> Population-based Methods\only<7->{:%
+\item<9-> Population-based Methods\only<10->{:%
 \begin{itemize}%
 \item Maintain population~$S$ of $|S|=\mu\geq1$ solutions, sample set~$N$ of $|N|=\lambda\geq1$ new solutions in each step by creating modified copies of the elements in~$S$, then update $S$.%
-\only<-9>{%
-\item<8-> {\color{green!60!black}Advantage}: Less likely to get stuck at local optimum.%
-\item<9-> {\color{red!60!black}Disadvantage}: Slow.%
+\only<-12>{%
+\item<11-> {\color{green!60!black}Advantage}: Less likely to get stuck at local optimum.%
+\item<12-> {\color{red!60!black}Disadvantage}: Slow.%
 }%
 \end{itemize}%
 }%
 %
-\item<10-> Model-based Methods\only<11->{:%
+\item<14-> Model-based Methods\only<15->{:%
 \begin{itemize}%
 \item Maintain a stochastic model~$M$ (usually a multivariate probability distribution) of what good solutions could look like, sample set~$N$ of $|N|=\lambda\geq1$ new solutions based on~$M$ in each step, then update~$M$.%
-\only<-13>{%
-\item<12-> {\color{green!60!black}Advantage}: Sometimes really good performance.%
-\item<13-> {\color{red!60!black}Disadvantage}: Complicated, sampling and model update may be slow.%
+\only<-17>{%
+\item<16-> {\color{green!60!black}Advantage}: Sometimes really good performance.%
+\item<17-> {\color{red!60!black}Disadvantage}: Complicated, sampling and model update may be slow.%
 }%
 \end{itemize}%
 }%
 %
-\item<14-> Hybrid Algorithms\only<15->{:%
+\item<19-> Hybrid Algorithms\only<20->{:%
 \begin{itemize}%
 \item Usually combine model-based or population-based approach with \glsFull{algoLS}: Each new solution from model/population is refined with local search.%
-\only<-17>{%
-\item<16-> {\color{green!60!black}Advantage}: Fast~(because \glsShort{algoLS}), good global search~(because of population/model)%
-\item<17-> {\color{red!60!black}Disadvantage}: usually few.%
+\only<-22>{%
+\item<21-> {\color{green!60!black}Advantage}: Fast~(because \glsShort{algoLS}), good global search~(because of population/model)%
+\item<22-> {\color{red!60!black}Disadvantage}: usually few.%
 }%
 \end{itemize}%
 }%
 %
 \end{itemize}%
+}%
 %
+\locateGraphic{2,18}{width=0.8\paperwidth}{\sharedDir/graphics/metaheuristic_families/metaheuristic_families}{0.1}{0.175}%
+\locateGraphic{3}{width=0.8\paperwidth}{\sharedDir/graphics/metaheuristic_families/metaheuristic_families_1}{0.1}{0.175}%
+\locateGraphic{8}{width=0.8\paperwidth}{\sharedDir/graphics/metaheuristic_families/metaheuristic_families_2}{0.1}{0.175}%
+\locateGraphic{13}{width=0.8\paperwidth}{\sharedDir/graphics/metaheuristic_families/metaheuristic_families_3}{0.1}{0.175}%
+%%
 \end{frame}%
 %
 %
@@ -364,14 +373,17 @@
 \xdef\sharedSlideTitle{Example:~Simulated Annealing}%
 \input{\sharedDir/slides/optimization_sa.tex}%
 %
-\begin{frame}%
+\begin{frame}[t]%
 \frametitle{Problem Domains}%
 \begin{itemize}%
+\only<-1>{%
 \item We now have at least a cursory understanding of \glspl{metaheuristic}.%
+}%
 \item<2-> So let's skip directly to the \emph{research frontier} of this field.%
-\item<3-> Let us therefore look a handful of discrete and combinatorial problems.%
-\item<4-> (We ignore the continuous domain~$\searchSpace=\realNumbers^{\scale}$.)%
+\item<3-> Let us look at discrete and combinatorial problems.%
 \end{itemize}%
+%
+\locateGraphic{}{width=0.8\paperwidth}{\sharedDir/graphics/example_application_areas/example_application_areas}{0.1}{0.27}%
 \end{frame}%
 %
 %
@@ -391,7 +403,7 @@
 %
 \item<4-> Thus, the common discrete benchmarks here often have the goal to investigate problematic aspects of discrete problems in isolation\cite{ZWWW2026WFFAFTSIFGLS,DYHWSB2020BDOHWI}.%
 %
-\item<5-> These benchmarks are functions that scale with~\scale\ and are usually computable in~\bigOb{\scale} or~\bigOb{\scale^2}.%
+\item<5-> These benchmarks are functions that scale with~\scale\ and are usually very fast to compute.%
 %
 \item<6-> Their optima are known~(but the algorithms we apply to them don't know them).%
 %
@@ -404,36 +416,51 @@
 \frametitle{Black-Box Discrete Optimization Benchmarks: Benchmarks}%
 \begin{itemize}%
 %
-\item \alert<-1>{\gls{optOneMax}}\cite{DJW2006UALBFRSHIBBO,M1992HGARWMAH}\only<-1>{:~maximize number of \texttt{1} bits, very easy, single optimum.}%
+\item \alert<-2>{\gls{optOneMax}}\cite{DJW2006UALBFRSHIBBO,M1992HGARWMAH}\only<-2>{:~maximize number of \texttt{1} bits, very easy, single optimum.}%
 %
-\only<-2>{\item<2->}\only<3->{,} \alert<-2>{\glsFull{optLinHarm}}\cite{DYHWSB2020BDOHWI,DJW2002OTAOTOPOEA}\only<-2>{:~like \gls{optOneMax}, but bits have linearly increasing weights.}%
+\only<-3>{\item<3->}\only<4->{,} \alert<-3>{\glsFull{optLinHarm}}\cite{DYHWSB2020BDOHWI,DJW2002OTAOTOPOEA}\only<-3>{:~like \gls{optOneMax}, but bits have linearly increasing weights.}%
 %
-\only<-3>{\item<3->}\only<4->{,} \alert<-3>{\glsFull{optBinInt}}\cite{TGG1998DCDATSSOP}\only<-3>{:~like \gls{optLinHarm}, but bits have exponentially increasing weights.}%
+\only<-4>{\item<4->}\only<5->{,} \alert<-4>{\glsFull{optBinInt}}\cite{TGG1998DCDATSSOP}\only<-4>{:~like \gls{optLinHarm}, but bits have exponentially increasing weights.}%
 %
-\only<-4>{\item<4->}\only<5->{,} \alert<-4>{\gls{optLeadingOnes}}\cite{R1997CPOEA,W1989TGAASPWRBAORTIB}\only<-4>{:~number of leading \texttt{1} bits; contribution of variable~$x_i$ depends on all variables~$x_j$ with~$j<i$.}%
+\only<-5>{\item<5->}\only<6->{,} \alert<-5>{\gls{optLeadingOnes}}\cite{R1997CPOEA,W1989TGAASPWRBAORTIB}\only<-5>{:~number of leading \texttt{1} bits; contribution of variable~$x_i$ depends on all variables~$x_j$ with~$j<i$.}%
 %
-\only<-5>{\item<5->}\only<6->{,} \alert<-5>{\gls{optTrap}}\cite{DJW2002OTAOTOPOEA,NB2003AAOTBOSEAOTF}\only<-5>{:~\gls{optOneMax}, but optimum and worse solution swapped -- extremely hard, local search needs exponential runtime.}%
+\only<-6>{\item<6->}\only<7->{,} \alert<-7>{\gls{optTrap}}\cite{DJW2002OTAOTOPOEA,NB2003AAOTBOSEAOTF}\only<-6>{:~\gls{optOneMax}, but optimum and worse solution swapped -- extremely hard, local search needs exponential runtime.}%
 %
-\only<-6>{\item<6->}\only<7->{,} \alert<-6>{\gls{optTwoMax}}\cite{FQW2018ELDBOAWHTMO,VHGN2002FTTIMEAHSP}\only<-6>{:~two optima, a global and a local one, of same size, local search needs exponential runtime with 50\% probability.}%
+\only<-7>{\item<7->}\only<8->{,} \alert<-9>{\gls{optTwoMax}}\cite{FQW2018ELDBOAWHTMO,VHGN2002FTTIMEAHSP}\only<-7>{:~two optima, a global and a local one, of same size, local search needs exponential runtime with 50\% probability.}%
+%xxx
+\only<-8>{\item<8->}\only<9->{,} \alert<-8>{\gls{optJump}}\cite{DJW2002OTAOTOPOEA,FQW2018ELDBOAWHTMO}\only<-8>{:~like \gls{optOneMax}, but last $\omega$~bit flips around optimum are deceptive = lead away from optimum.}%
 %
-\only<-7>{\item<7->}\only<8->{,} \alert<-7>{\gls{optJump}}\cite{DJW2002OTAOTOPOEA,FQW2018ELDBOAWHTMO}\only<-7>{:~like \gls{optOneMax}, but last $\omega$~bit flips around optimum are deceptive = lead away from optimum.}%
+\only<-9>{\item<9->}\only<10->{,} \alert<-9>{\gls{optPlateau}}\cite{AD2018PRAFP}\only<-9>{:~like \gls{optJump}, but last $\omega$~bit fips around optimum are neutral = have same objective value.}%
 %
-\only<-8>{\item<8->}\only<9->{,} \alert<-8>{\gls{optPlateau}}\cite{AD2018PRAFP}\only<-8>{:~like \gls{optJump}, but last $\omega$~bit fips around optimum are neutral = have same objective value.}%
+\only<-10>{\item<10->}\only<11->{,} \alert<-10>{\glsFullpl{optIsing}}\cite{DYHWSB2020BDOHWI,F2004APUBFAMBAOTTDIM,FW2005TODIMMVR}\only<-10>{:~variables should take on same values as neighbors in a given topology~(ring, torus, \dots); many interactions between variables.}%
 %
-\only<-9>{\item<9->}\only<10->{,} \alert<-9>{\glsFullpl{optIsing}}\cite{DYHWSB2020BDOHWI,F2004APUBFAMBAOTTDIM,FW2005TODIMMVR}\only<-9>{:~variables should take on same values as neighbors in a given tology~(ring, torus, \dots); many interactions between variables.}%
-%
-\only<-10>{\item<10->}\only<11->{,} \alert<-10>{\gls{optNQueens}}\cite{DYHWSB2020BDOHWI}\only<-10>{:~place $N$~queens on a chessboard so that they cannot beat each other, many interactions between variables.}%
-%
-\only<-11>{\item<11->}\only<12->{,} \alert<-11>{\gls{optWModel}}\cite{WW2018DFOCOPATTWBPFST,WNSRG2008ATMFMOERANFL}\only<-11>{:~allows you to tune and combine the above features.}%
-%
-\item<12-> If an algorithm performs well on all of these problems, then it can probably also solve real problems quite well\dots%
+\only<-12>{\item<11->}\only<13->{,} \alert<-12>{\gls{optNQueens}}\cite{DYHWSB2020BDOHWI}\only<-12>{:~place $N$~queens on a chessboard so that they cannot beat each other, many interactions between variables.}%
+%%
+\item<13-> If an algorithm performs well on all of these problems, then it can probably also solve real problems quite well\dots%
 %
 \end{itemize}%
-\locateGraphic{1}{width=0.3\paperwidth}{\sharedDir/graphics/discrete_benchmarks/discrete_benchmarks_onemax}{0.67}{0.6}%
-\locateGraphic{5}{width=0.3\paperwidth}{\sharedDir/graphics/discrete_benchmarks/discrete_benchmarks_onemax_trap}{0.67}{0.6}%
-\locateGraphic{6}{width=0.3\paperwidth}{\sharedDir/graphics/discrete_benchmarks/discrete_benchmarks_twomax}{0.67}{0.6}%
-\locateGraphic{7}{width=0.3\paperwidth}{\sharedDir/graphics/discrete_benchmarks/discrete_benchmarks_jump}{0.67}{0.6}%
-\locateGraphic{8}{width=0.3\paperwidth}{\sharedDir/graphics/discrete_benchmarks/discrete_benchmarks_plateau}{0.67}{0.6}%
+%
+\locateGraphic{1}{width=0.9\paperwidth}{\sharedDir/graphics/discrete_benchmarks/new/OneMax}{0.05}{0.29}%
+\locateGraphic{2}{width=0.7\paperwidth}{\sharedDir/graphics/discrete_benchmarks/new/OneMax_impact}{0.15}{0.25}%
+%
+\locateGraphic{3}{width=0.7\paperwidth}{\sharedDir/graphics/discrete_benchmarks/new/LinHarm_impact}{0.15}{0.25}%
+%
+\locateGraphic{4}{width=0.7\paperwidth}{\sharedDir/graphics/discrete_benchmarks/new/BinInt_impact}{0.15}{0.25}%
+%
+\locateGraphic{5}{width=0.65\paperwidth}{\sharedDir/graphics/discrete_benchmarks/new/LeadingOnes_impact}{0.175}{0.31}%
+%
+\locateGraphic{6}{width=0.8\paperwidth}{\sharedDir/graphics/discrete_benchmarks/new/Trap}{0.1}{0.38}%
+%
+\locateGraphic{7}{width=0.8\paperwidth}{\sharedDir/graphics/discrete_benchmarks/new/TwoMax}{0.1}{0.38}%
+%
+\locateGraphic{8}{width=0.8\paperwidth}{\sharedDir/graphics/discrete_benchmarks/new/Jump}{0.1}{0.38}%
+%
+\locateGraphic{9}{width=0.8\paperwidth}{\sharedDir/graphics/discrete_benchmarks/new/Plateau}{0.1}{0.38}%
+%
+\locateGraphic{10}{width=0.8\paperwidth}{\sharedDir/graphics/discrete_benchmarks/new/Ising1D_impact}{0.1}{0.38}%
+%
+\locateGraphic{11}{width=0.6\paperwidth}{\sharedDir/graphics/discrete_benchmarks/new/nqueens_surplus_conflicts}{0.2}{0.38}%
+\locateGraphic{12}{width=0.6\paperwidth}{\sharedDir/graphics/discrete_benchmarks/new/nqueens_valid}{0.2}{0.38}%
 \end{frame}%
 %
 \begin{frame}%
@@ -470,9 +497,8 @@
 %
 \item<3-> The \alert<-2>{\glsShort{algoG2P1GA}} by \citeauthor{S2012CSUBBA}~\bracketCite{S2012CSUBBA,S2017HCSUBBAIGA,CPD2018TAMPARAOEA,CPD2018ASPFTUOCIBBO}:~An algorithm using a binary operator and proven to be twice as fast as any unary-operator only black-box method on \gls{optOneMax}.%
 %
-\item<4-> \alert<-3>{\glsShort{algoFEAopo}} by \citeauthor{WWLC2021FFAMOAIUBTOTOFV}~\bracketCite{WWLC2021FFAMOAIUBTOTOFV,WWLCL2023FFAOWBFGSCBE,ZWWW2026WFFAFTSIFGLS}, i.e., the \glsShort{algoEAopo} with \glsFull{algoFFA}:~the \emph{only} algorithm achieving polynomial runtime on \gls{optTrap}, \gls{optTwoMax}, and \gls{optJump}.\uncover<4->{ %
-\alert{Invented here.}%
-}%
+\item<4-> \alert<-3>{\glsShort{algoFEAopo}} and \alert<-3>{\glsShort{algoFRLS}} based on \glsFull{algoFFA} by \alert{our team}~\bracketCite{WWLC2021FFAMOAIUBTOTOFV,WWLCL2023FFAOWBFGSCBE,ZWWW2026WFFAFTSIFGLS}:~the \emph{only} algorithm(s) achieving polynomial runtime on \gls{optTrap}, \gls{optTwoMax}, and \gls{optJump}.%
+%
 \end{itemize}}%
 %
 \end{itemize}%
@@ -508,11 +534,11 @@
 %
 \item<3-> \alert{Incomplete Solvers}: provide good solutions quickly, but may not guarantee optimality.%
 %
-\item<4-> \alert{\glslink{anytimeAlgorithm}{Anytime Solvers}}: Can provide a guess about the solution at each step, i.e., you can stop it anytime and get an approximate result.%
+\item<4-> \alert{\glslink{anytimeAlgorithm}{Anytime Solvers}}: Can provide a guess about the solution at each step, i.e., you can stop it anytime and get an approximate result\scite{BD1989STDPP2}.%
 \end{itemize}%
 }%
 %
-\item<5-> \Glspl{metaheuristic} tend to be incomplete solvers and these are therefore more interesting for us.%
+\item<5-> \Glspl{metaheuristic} tend to be incomplete anytime solvers and these are therefore more interesting for us.%
 \end{itemize}%
 \end{frame}%
 %
@@ -556,20 +582,34 @@
 %
 \subsection{Low Autocorrelation Binary Sequences}%
 %
-\begin{frame}%
+\begin{frame}[t]%
 \frametitle{Low Autocorrelation Binary Sequences: Introduction}%
+\only<-6>{%
 \begin{itemize}%
+\only<-4>{%
 \item \glsFullpl{optLABS} are bit strings of length~\scale\ whose autocorrelation is as low as possible.%
 %
 \item<2-> This means that sub-sequences of any length~$1\leq k<\scale$ should ideally never repeat.%
 %
-\item<3-> The objective function~$\objFun:\{0,1\}^{\scale}\mapsto\naturalNumbersZ$ represents the energy of a bit string~\sespel\ and can be defined as~$\objFunb{\sespel}=\sum_{k=1}^{\scale-1}\left(\sum_{i=0}^{\scale-1-k} \arrayIndex{s}{i} \cdot \arrayIndex{s}{i+k}\right)^2$ with~$\arrayIndex{s}{j}=2\arrayIndex{\sespel}{j}-1$.%
+\item<3-> The objective function~$\objFun:\{0,1\}^{\scale}\mapsto\naturalNumbersZ$ represents the energy of a bit string~\sespel\ and can be defined as~$\objFunb{\sespel}=\sum_{k=1}^{\scale-1}\left(\sum_{i=0}^{\scale-1-k} \arrayIndex{s}{i} \cdot \arrayIndex{s}{i+k}\right)^2$ with~$\arrayIndex{s}{j}=2\arrayIndex{\sespel}{j+1}-1$.%
+}%
 %
 \item<4-> Such sequences are needed for communication engineering\cite{MDW2015NESFLLABS,BBB2017LABSOIMFARPTAT}, cryptography\cite{MDW2015NESFLLABS}, as well as modulation pulses in radar and sonar ranging\cite{PM2016LABS}.%
 %
-\item<5-> The \glsShort{optLABS} is \npHard\cite{T2021CNAOTELOTLABSP}.%
+\item<6-> The \glsShort{optLABS} is \npHard\cite{T2021CNAOTELOTLABSP}.%
 %
 \end{itemize}%
+}%
+%
+\locateGraphic{5-6}{width=0.8\paperwidth}{\sharedDir/graphics/low_autocorrelation_binary_sequences/labs_application_moon_echo}{0.1}{0.25}%
+%
+%
+\locateGraphic{7}{width=0.95\paperwidth}{\sharedDir/graphics/low_autocorrelation_binary_sequences/labs_n20_allones}{0.025}{0.15}%
+%
+\locateGraphic{8}{width=0.95\paperwidth}{\sharedDir/graphics/low_autocorrelation_binary_sequences/labs_n20_random}{0.025}{0.15}%
+%
+\locateGraphic{9}{width=0.95\paperwidth}{\sharedDir/graphics/low_autocorrelation_binary_sequences/labs_n20_optimal}{0.025}{0.15}%
+%
 \end{frame}%
 %
 \begin{frame}%
@@ -651,7 +691,7 @@
 %
 \subsection{Traveling Salesperson Problem}%
 %
-\begin{frame}%
+\begin{frame}[t]%
 \frametitle{Traveling Salesperson Problem: Introduction}%
 \begin{itemize}%
 %
@@ -663,12 +703,15 @@
 %
 \item<4-> Hence, the objective function subject to minimization is~$\objFunb{\sespel}=\matrixIndex{\matrixDistance}{\arrayIndex{\sespel}{\scale}}{\arrayIndex{\sespel}{1}}+\sum_{i=1}^{\scale-1}\matrixIndex{\matrixDistance}{\arrayIndex{\sespel}{i}}{\arrayIndex{\sespel}{i+1}}$.%
 %
-\item<5-> The \glsShort{optTSP} has many applications\cite{ABCC2006TTSPACS}, including in transportation, logistics, (circuit) plotting and drilling problems\cite{GJR1991OCOPADMACS}, telescope aiming, and genome sequencing.%
+\item<5-> The \glsShort{optTSP} has many applications\cite{ABCC2006TTSPACS}, including\only<-6>{\\} transportation, logistics, (circuit) plotting and drilling\only<-6>{\\} problems\cite{GJR1991OCOPADMACS}, telescope aiming,\only<-6>{\\} and genome sequencing.%
 %
-\item<6-> The \glsShort{optTSP} is \npHard\cite{GJ1979CAIAGTTTONC,GP2002TTSPAIV,K1988TCOOP}.%
+\item<7-> The \glsShort{optTSP} is \npHard\cite{GJ1979CAIAGTTTONC,GP2002TTSPAIV,K1988TCOOP}.%
 %
 %
 \end{itemize}%
+\locateGraphic{-2}{width=0.5\paperwidth}{\sharedDir/graphics/tsp_china/tsp_china}{0.25}{0.24}%
+\locateGraphic{5}{width=0.3\paperwidth}{\sharedDir/graphics/tsp_for_drilling/tsp_for_drilling_1}{0.65}{0.4}%
+\locateGraphic{6}{width=0.3\paperwidth}{\sharedDir/graphics/tsp_for_drilling/tsp_for_drilling}{0.65}{0.4}%
 \end{frame}%
 %
 \begin{frame}%
