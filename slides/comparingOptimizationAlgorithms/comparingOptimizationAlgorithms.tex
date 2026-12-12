@@ -36,14 +36,14 @@
 \only<6-7>{\item<6-> Let's say we have a number of cities~\scale\only<-6>{.}\uncover<7->{ and a runtime as a function~$R(\scale)$ in this log-log plot.}}%
 \only<8>{\item<8-> A linear function means that the runtime~$R(\scale)$ grows slowly with~\scale.}%
 \only<9>{\item<9-> A quadratic function~(a straight line in log-log plots) is also OK.}%
-\only<10-11>{\item<10-> A quartic function \only<-10>{$R(\scale)=\scale^4$ gets quite large for growing~\scale}\only<11>{exceeds the number of milliseconds per day at~$\scale\approx512$}.}%
+\only<10-11>{\item<10-> A quartic function \only<-10>{$R(\scale)=\scale^4$ gets quite large for growing~\scale}\only<11>{exceeds the number of microseconds per day at~$\scale\approx542$}.}%
 \only<12-13>{\item<12-> \only<-12>{But this is nothing compared to the exponential function~$R(\scale)=1.1^{\scale}$\dots}\only<13->{A runtime of~$1.1^{\scale}$ becomes infeasible for~$\scale>512$.}}%
 \only<14-15>{\item<14-> For larger bases, the runtime grows even faster.}%
 \only<16-17>{\item<16-> If we would enumerate all possible tours of \scale~cities in a \gls{optTSP}, that would be~\factorial{\scale}.}%
 \only<3-5,18->{%
 \begin{itemize}%
 \only<-5>{\item Clearly, there is (at least) one shortest tour.}%
-\only<-8>{\item<5-> \only<-5>{Theory proofs that the worst-case runtime needed to find this tour grows exponentially with the number~\scale\ of cities we want to visit.\cite{LLRKS1993SASAAC,CPW1998AROMSCAAA,C1971TCOTPP,K1972RACP,A2008TLOQC}}%
+\only<-8>{\item<5-> \only<-5>{Theory points toward that the worst-case runtime needed to find this tour grows exponentially with the number~\scale\ of cities we want to visit.\cite{LLRKS1993SASAAC,CPW1998AROMSCAAA,C1971TCOTPP,K1972RACP,A2008TLOQC}}%
 \only<18->{\item Finding the best tour (what exact algorithms do) may take too long.}}%
 \only<-20>{\item<19-> But we can find just \alert{some} tour very quickly.}%
 \only<-21>{\item<20-> Of course the quality of that tour will be lower\only<20>{: the tour will be longer than the best one}.}%
@@ -168,10 +168,10 @@ We can measure (count) the \glsFullpl{objFE}, i.e., the number of tested candida
 %
 \begin{frame}\frametitle{Do not count generations}%
 \begin{itemize}%
-\item In an \glsFull{algoEA}\cite{W2009GOATAA,BFM1997HOEC}, in each generation~(=~iteration), a set of new solution is created and evaluated.%
+\item In an \glsFull{algoEA}\cite{W2009GOATAA,BFM1997HOEC}, in each generation~(=~iteration), a set of new solutions is created and evaluated.%
 \item<2-> Traditionally, the number of generations passed until some goal was reached was used in the \gls{algoEA} community.%
-\item<3-> Do not use the number of \emph{generations} in your \gls{algoEA} as time measure! Instead count the \glspl{objFE}\only<-3>{.}\uncover<4->{,~because:}%
-\item<4-> The \inQuotes{number of generations} are not really comparable for different population sizes or with algorithms that do not use populations.%
+\item<3-> Do not use the number of \emph{generations} in your \gls{algoEA} as a time measure! Instead count the \glspl{objFE}\only<-3>{.}\uncover<4->{,~because:}%
+\item<4-> The \inQuotes{number of generations} is not really comparable for different population sizes or with algorithms that do not use populations.%
 \item<5-> Often, the mapping between generations and \glspl{objFE} is not clear\uncover<6->{, for example%
 \begin{itemize}%
 \item Do you evaluate offspring solutions that are identical to their parents?%
@@ -261,7 +261,7 @@ We can measure (count) the \glsFullpl{objFE}, i.e., the number of tested candida
 \item \alert{Best objective function value reached after a certain number of \glspl{objFE}}%
 \item<2-> Preferred by many benchmark suites such as\cite{TLSYW2010BFFTC2SSACOLSGO}.%
 \item<3-> Practice Perspective: Best results achievable with given time budget wins.%
-\item<4-> This perspective maybe less suitable for scientific benchmarking, but surely is useful in practice.%
+\item<4-> This perspective may be less suitable for scientific benchmarking, but surely is useful in practice.%
 \item<5-> \inQuotes{How good is the tour for the \gls{optTSP} that we can find in 5~minutes with our algorithm?}
 \item<6-> Always well-defined, because vertical cuts can always be reached.%
 \end{itemize}%
@@ -382,7 +382,7 @@ We can measure (count) the \glsFullpl{objFE}, i.e., the number of tested candida
 \frametitle{Measures of the Average}%
 \begin{itemize}%
 \item Assume that we have obtained a sample~$A=(\arrayIndex{a}{0}, \arrayIndex{a}{1}, \dots, \arrayIndex{a}{n-1})$ of $n$~observations from an experiment\only<-1>{.}\uncover<2->{, e.g., we have measured the qualities~$\arrayIndex{a}{i}$ of the best discovered solutions of $n=101$ independent runs of an optimization algorithm.}%
-\item<3-> We usually want to reduce this set of numbers to a single value which can give us an impression of what the \inQuotes{average outcome} (or result quality is).%
+\item<3-> We usually want to reduce this set of numbers to a single value which can give us an impression of what the \inQuotes{average outcome} (or result quality) is.%
 \item<4-> Three of the most common options for doing so, for estimating the \inQuotes{center} of a distribution, are the \alert{arithmetic mean}, the \alert{median}, and the \alert{geometric mean}.%
 \end{itemize}%
 \end{frame}%
@@ -423,7 +423,7 @@ The median~\medianb{A} is the value separating the bigger-valued half from the s
 \begin{itemize}%
 \only<-4>{%
 \item Sometimes the data contains outliers\cite{G1969PFDOOIS,M1992ITE}\only<-1>{.}\uncover<2->{, i.e., observations which are much different from the other measurements.}
-\item<3-> They may represent measurement errors or observations which have been been disturbed by unusual effects.%
+\item<3-> They may represent measurement errors or observations which have been disturbed by unusual effects.%
 }%
 \item<4-> For example, maybe the operating system was updating itself during a run of one of our algorithms and, thus, took away some of the computation budget.%
 \item<5-> In my experiments here, there are sometimes outliers in the time that it takes to create and evaluate the first candidate solution.%
@@ -447,13 +447,13 @@ B &=& (1, 3, 4, 4, 4, 5, 6, 6, 6, 6, 7, 7, 9, 9, 9, 10, 11, 12, \textcolor{red}{
 \item We find that\uncover<3->{%
 \begin{itemize}%
 \item $\arithMeanb{A}=\frac{1}{19}\sum_{i=0}^{18} \arrayIndex{a}{i} = \frac{133}{19} = 7$\uncover<4->{ and}%
-\item<4-> $\arithMeanb{B}=\frac{1}{19}\sum_{i=0}^{18} \arrayIndex{b}{i} = \frac{10'127}{19} = 553$\uncover<5->{, while}%
+\item<4-> $\arithMeanb{B}=\frac{1}{19}\sum_{i=0}^{18} \arrayIndex{b}{i} = \frac{10'127}{19} = 533$\uncover<5->{, while}%
 \item<5-> $\medianb{A}=\arrayIndex{a}{9} = 6$\uncover<6->{ and}%
 \item<6-> $\medianb{B}=\arrayIndex{b}{9} = 6$.%
 \end{itemize}%
 }%
 \item<7-> The median is not affected by the outliers.%
-\item<8-> $\arithMeanb{B}=553$ is a value completely different from anything that actually occurs in~$B$\dots\ {\dots}it gives us a completely wrong impression.%
+\item<8-> $\arithMeanb{B}=533$ is a value completely different from anything that actually occurs in~$B$\dots\ {\dots}it gives us a completely wrong impression.%
 \end{itemize}%
 }%
 %
@@ -521,7 +521,7 @@ The geometric mean~\geoMeanb{A} is the $n$\textsuperscript{th} root of the produ
 \only<-13>{\item<2-> Let's say we solve the problem instances $I_1$ to $I_3$ with the different algorithms $A_1$ to $A_3$.}%
 \only<-14>{\item<3-> We measure the required runtimes as follows:}%
 \only<-17>{\item<14-> The arithmetic mean\only<15->{\only<-15>{ and}\only<16->{,} the median\only<16->{, and the geometric mean}} values are the same.}%
-\only<-18>{\item<17-> We can conclude that the three algorithms offer the same performance in average over these benchmark instances.}%
+\only<-18>{\item<17-> We can conclude that the three algorithms offer the same performance on average over these benchmark instances.}%
 \only<-20>{\item<18-> But often the measured numbers \inQuotes{look messier} and are harder to compare at first glance.}%
 \only<-21>{\item<19-> So often we want to normalize them by picking one algorithm as \inQuotes{standard} and dividing them by its measurements.}%
 \only<-22>{\item<20-> Let's say \textcolor<21>{blue}{$A_1$} was a well-known heuristic, maybe we even took its results from a paper, and we want to use it as baseline for comparison and normalize our data by it.}%
@@ -536,7 +536,7 @@ The geometric mean~\geoMeanb{A} is the $n$\textsuperscript{th} root of the produ
 \only<-40>{\item<39-> Only the geometric mean still indicates that the algorithms perform the same\dots}%
 \item<40-> The geometric mean is the only meaningful average if we have \alert{normalized} data!\cite{FW1986HNTLWSTCWTSBR}%
 \item<41-> And we very often have normalized data.%
-\item<42-> For example, at least half of the papers on the \glsFull{optJSSP} normalize the result qualities they obtain on benchmark instances with the \glsFullpl{BKS}\only<-42>{\cite{W2019JRDAIOTJSSP}.}\uncover<43->{ and then compute the arithmetic mean\cite{W2019JRDAIOTJSSP}.}%
+\item<42-> For example, many papers on the \glsFull{optJSSP} normalize the result qualities they obtain on benchmark instances with the \glsFullpl{BKS}\only<-42>{\cite{W2019JRDAIOTJSSP}.}\uncover<43->{ and then compute the arithmetic mean\cite{W2019JRDAIOTJSSP}.}%
 %
 \end{itemize}%
 %
@@ -631,7 +631,7 @@ The geometric mean~\geoMeanb{A} is the $n$\textsuperscript{th} root of the produ
 \item The average gives us a good impression about the central value or location of a distribution.%
 \item<2-> It does not tell us much about the range of the data.%
 \item<3-> We do not know whether the data we have measured is very similar to the median or whether it may differ very much from the mean.%
-\item<4-> An average alone is not very meaningful -- if we known nothing about the range of the data.%
+\item<4-> An average alone is not very meaningful -- if we know nothing about the range of the data.%
 \item<5-> We can therefore compute a measure of dispersion, i.e., a value that tells us whether the observations are stretched and spread far or squeezed tight around the center.%
 \end{itemize}%
 \end{frame}%
@@ -678,7 +678,7 @@ The standard deviation~\sampleStdDevb{A} of a data sample~$A=(\arrayIndex{a}{0},
 \frametitle{Quantiles}%
 \begin{definition*}[Sample Quantile]%
 The $q$\nobreakdashes-quantiles are the cut points that divide a sorted data sample~$A=(\arrayIndex{a}{0},\arrayIndex{a}{1}, \dots, \arrayIndex{a}{n-1})$ where $\arrayIndex{a}{i-1}\leq \arrayIndex{a}{i} \; \forall i \in 1\dots (n-1)$ into $q$ equally-sized parts.%
-\uncover<2->{ \sampleQuantile{k}{q}{A}~be the $k$\textsuperscript{th}~$q$\nobreakdashes-quantile, with $k\in 1\dots (q-1)$, i.e., there are $q-1$ of the $q$\nobreakdashes-quantiles.%
+\uncover<2->{ Let~\sampleQuantile{k}{q}{A}~be the $k$\textsuperscript{th}~$q$\nobreakdashes-quantile, with $k\in 1\dots (q-1)$, i.e., there are $q-1$ of the $q$\nobreakdashes-quantiles.%
 %
 \begin{equation}%
 \begin{array}{rcl}
@@ -1002,7 +1002,7 @@ O=A\cup B&\Longrightarrow&\sum_{\forall a\in A}a = \left(\sum_{\forall o\in O}o\
 \begin{frame}[t]\frametitle{A More Specific Example}%
 %
 \begin{itemize}%
-\item The probability~$p$ to observe a constallation at least as extreme as~$A$ or~$B$ under~$H_0$ is thus:%
+\item The probability~$p$ to observe a constellation at least as extreme as~$A$ or~$B$ under~$H_0$ is thus:%
 \end{itemize}%
 \addtocounter{equation}{-1}%
 \begin{equation}%
@@ -1013,7 +1013,7 @@ p=\frac{\textnormal{\#cases~$C$}:\arithMeanb{C}\leq \arithMeanb{B}}{\textnormal{
 \item<2-> If we claim that~$A$ and~$B$ are from distributions with means as different as observed\dots%
 \item<3-> {\dots}we are wrong with probability $p\approx 0.13$
 \item<4-> At a significance level of $\ensuremath{\alpha}=2\%$, the \alert{means} of~$A$ and~$B$ are not significantly different! ($2\%<0.13$)%
-\item<5-> Actually: This here is an example for an \emph{Randomization Test}\cite{BLB2008VMIDBS,E1995RT}.%
+\item<5-> Actually: This here is an example for a \emph{Randomization Test}\cite{BLB2008VMIDBS,E1995RT}.%
 \item<6-> \alert<6>{The method here is only feasible for small sample sets, real tests are more sophisticated}%
 \end{itemize}%
 %
@@ -1046,7 +1046,7 @@ p=\frac{\textnormal{\#cases~$C$}:\arithMeanb{C}\leq \arithMeanb{B}}{\textnormal{
 \item<11-> Non-Parametric Tests%%
 \only<12->{%
 \begin{itemize}%
-\item Make few assumption about the distribution from which the data was sampled.%
+\item Make few assumptions about the distribution from which the data was sampled.%
 \item<13-> Examples\cite{W2009GOATAA}: %
 the \mbox{Wilcoxon rank sum test} with continuity correction (also called \mbox{Mann-Whitney U test\cite{B1972CCSURS,SC1988NSFTBS,HW1973NSM,MW1947OATOWOOTRVISLTTO}}), %
 \mbox{Fisher's Exact Test\cite{F1922OTIOCFCTATCOP}}, %
@@ -1055,7 +1055,7 @@ the \mbox{Randomization Test\cite{BLB2008VMIDBS,E1995RT}}, and %
 \mbox{Wilcoxon's Signed Rank Test\cite{W1945ICBRM}}.%
 \item<14-> These tests are more \alert{robust} (less assumptions)%
 \item<15-> \alert<15>{This usually is the kind of test we want to use.}%
-\item<16-> They work similar to the previous test example, but with larger sample sizes%
+\item<16-> They work similarly to the previous test example, but with larger sample sizes%
 \item<17-> \alert{Often, the most suitable test is the Mann-Whitney U test.}
 \end{itemize}%
 }%
@@ -1073,7 +1073,7 @@ the \mbox{Randomization Test\cite{BLB2008VMIDBS,E1995RT}}, and %
 \item<3-> If I have two different algorithms $\mathcal{A}$ and $\mathcal{B}$, logic dictates that their performance is also different.%
 \item<4-> But is this difference usually significant?%
 \item<5-> From the viewpoint of statistics: Probably \alert<5>{yes}.%
-\item<6-> If I just conduct enough runs, maybe thousands, or millions, than even a difference of 0.001\% in performance will pass a test as \alert<6>{significant}.%
+\item<6-> If I just conduct enough runs, maybe thousands, or millions, then even a difference of 0.001\% in performance will pass a test as \alert<6>{significant}.%
 \item<7-> To be \alert{practically significant}, the measured difference of results should be \alert{large enough} and statistically significant already with few runs, say, 11 or 21, not just with $\geq100$ runs.%
 \end{itemize}%
 \end{frame}%
@@ -1086,11 +1086,11 @@ the \mbox{Randomization Test\cite{BLB2008VMIDBS,E1995RT}}, and %
 \only<2->{%
 \item<2-> $N$~Algorithms $\Rightarrow$ $k=N(N-1)/2$~statistical tests\only<-4>{ (e.g., Mann-Whitney U)}%
 \only<3->{%
-\item<3-> $k$~tests and each with error proability \ensuremath{\alpha}\only<4->{ $\Longrightarrow$ %
+\item<3-> $k$~tests and each with error probability \ensuremath{\alpha}\only<4->{ $\Longrightarrow$ %
 total probability~$E$ to make at least one error~$E=1-((1-\ensuremath{\alpha})^k)$%
 \item<6-> Correction needed\uncover<7->{: Bonferroni correction\cite{B1935ICDASGDT,S1995MHT,MJ1981SSI}\uncover<6->{:~Use $\ensuremath{\alpha}'=\ensuremath{\alpha}/k$ as significance level instead of $\ensuremath{\alpha}$, then the overall probability $E$ to make an error will remain $E\leq\ensuremath{\alpha}$.}}%
 }}}%
-\item<9-> The Bonferroni correction is very conservative and not suitable when checking independent parameters\cite{P1998WWWBA}, but for comparing optimization algorithm, it does the trick.
+\item<9-> The Bonferroni correction is very conservative, especially for many independent tests\cite{P1998WWWBA}, but for comparing optimization algorithms, it does the trick.
 Being conservative is good.
 \end{itemize}%
 }%
@@ -1138,7 +1138,7 @@ Being conservative is good.
 \item<3-> If we introduce a new optimization algorithm, we should test it on well-known, well-established benchmark problems.\uncover<4->{ For such problems, results from other well-known and well-established algorithms exist -- so we can compare our algorithm to them and investigate its performance objectively.}%
 \item<5-> If we introduce a new optimization problem, we should apply well-known and well-established algorithms to it.\uncover<6->{ This way we get proper baseline results and can understand whether the problem is hard for the state-of-the-art and/or how far this state-of-the-art allows us to go.}%
 \item<7-> If we have two \inQuotes{moving parts} at the same time, it is hard to understand whether an algorithm is good and whether a problem is hard.%
-\item<8-> If you have an own new algorithm on a new problem and use other algorithms for comparision, you might be tempted to just use the most basic configurations of these algorithms.\uncover<9->{ Then your algorithm might look good, while it actually is not.}%
+\item<8-> If you have an own new algorithm on a new problem and use other algorithms for comparison, you might be tempted to just use the most basic configurations of these algorithms.\uncover<9->{ Then your algorithm might look good, while it actually is not.}%
 \item<10> \alert{Know the standard benchmark instances for your field!}%
 \end{itemize}%
 \end{frame}%
@@ -1158,7 +1158,7 @@ Being conservative is good.
 %
 \begin{frame}[t]\frametitle{Cheating}%
 \centering%
-\alert{What are typical bad / cheating behavior in research on optimization?}\uncover<2->{%
+\alert{What are typical bad / cheating behaviors in research on optimization?}\uncover<2->{%
 \medskip%
 \begin{itemize}%
 \item Cherry-Picking\only<3-10>{:%

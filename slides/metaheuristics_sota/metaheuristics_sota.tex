@@ -110,7 +110,7 @@
 %
 \item<2-> What area has the \emph{largest} such \textcolor{rectangle-color}{rectangle}?%
 %
-\item<3-> We can solve this by realizing that $\aRectangleOfX={\color{square-color}{\left(13\text{cm}^2\right)}}-2{\color{small-triangle-color}{\left(\tfrac{1}{2}\aX^2\right)}}-2{\color{large-triangle-color}{\left(\tfrac{1}{2}(13\text{cm}-\aX)^2\right)}}$\only<-3>{.}\uncover<4->{ and then finding the maximum by setting $0=\aRectangleOfXDiff=-4\aX+26\text{cm}$.}%
+\item<3-> We can solve this by realizing that $\aRectangleOfX={\color{square-color}{\left(13\text{cm}\right)^2}}-2{\color{small-triangle-color}{\left(\tfrac{1}{2}\aX^2\right)}}-2{\color{large-triangle-color}{\left(\tfrac{1}{2}(13\text{cm}-\aX)^2\right)}}$\only<-3>{.}\uncover<4->{ and then finding the maximum by setting $0=\aRectangleOfXDiff=-4\aX+26\text{cm}$.}%
 %
 \item<5-> We get $\aXMax=6.5\text{cm}$\only<-5>{.}\uncover<6->{ and, hence, $\aRectangleMax=84.5\text{cm}^2$.}%
 %
@@ -430,7 +430,7 @@
 %xxx
 \only<-8>{\item<8->}\only<9->{,} \alert<-8>{\gls{optJump}}\cite{DJW2002OTAOTOPOEA,FQW2018ELDBOAWHTMO}\only<-8>{:~like \gls{optOneMax}, but last $\omega$~bit flips around optimum are deceptive = lead away from optimum.}%
 %
-\only<-9>{\item<9->}\only<10->{,} \alert<-9>{\gls{optPlateau}}\cite{AD2018PRAFP}\only<-9>{:~like \gls{optJump}, but last $\omega$~bit fips around optimum are neutral = have same objective value.}%
+\only<-9>{\item<9->}\only<10->{,} \alert<-9>{\gls{optPlateau}}\cite{AD2018PRAFP}\only<-9>{:~like \gls{optJump}, but last $\omega$~bit flips around optimum are neutral = have same objective value.}%
 %
 \only<-10>{\item<10->}\only<11->{,} \alert<-10>{\glsFullpl{optIsing}}\cite{DYHWSB2020BDOHWI,F2004APUBFAMBAOTTDIM,FW2005TODIMMVR}\only<-10>{:~variables should take on same values as neighbors in a given topology~(ring, torus, \dots); many interactions between variables.}%
 %
@@ -477,7 +477,7 @@
 %
 \item<4-> \glsFull{algoSGA}\cite{G1989GA,W2009GOATAA,BFM1997HOEC}:~traditional population-based \glsShort{algoGA}, now outdated%
 %
-\item<5-> \glsFull{algoTS}:~like \gls{algoRLS}, but forbit flipping of recently flipped bits to avoid cycles%
+\item<5-> \glsFull{algoTS}:~like \gls{algoRLS}, but forbid flipping of recently flipped bits to avoid cycles%
 \end{itemize}%
 }%
 %
@@ -497,7 +497,7 @@
 %
 \item<3-> The \alert<-2>{\glsShort{algoG2P1GA}} by \citeauthor{S2012CSUBBA}~\bracketCite{S2012CSUBBA,S2017HCSUBBAIGA,CPD2018TAMPARAOEA,CPD2018ASPFTUOCIBBO}:~An algorithm using a binary operator and proven to be twice as fast as any unary-operator only black-box method on \gls{optOneMax}.%
 %
-\item<4-> \alert<-3>{\glsShort{algoFEAopo}} and \alert<-3>{\glsShort{algoFRLS}} based on \glsFull{algoFFA} by \alert{our team}~\bracketCite{WWLC2021FFAMOAIUBTOTOFV,WWLCL2023FFAOWBFGSCBE,ZWWW2026WFFAFTSIFGLS}:~the \emph{only} algorithm(s) achieving polynomial runtime on \gls{optTrap}, \gls{optTwoMax}, and \gls{optJump}.%
+\item<4-> \alert<-3>{\glsShort{algoFEAopo}} and \alert<-3>{\glsShort{algoFRLS}} based on \glsFull{algoFFA} by \alert{our team}~\bracketCite{WWLC2021FFAMOAIUBTOTOFV,WWLCL2023FFAOWBFGSCBE,ZWWW2026WFFAFTSIFGLS}:~among the algorithms reported to achieve polynomial mean runtime on \gls{optTrap}, \gls{optTwoMax}, and \gls{optJump}.%
 %
 \end{itemize}}%
 %
@@ -514,7 +514,7 @@
 \frametitle{Maximum Satisfiability Problem: Benchmarks}%
 \begin{itemize}%
 %
-\item At so-called phase transition region with~$\frac{m}{n}\approx4.26$, the average instance hardness for \gls{algoSLS} algorithms is maximal\cite{HS2000SAORFROS,DNS2017TCAOEAORSkCF,DNS2015IRBFTOPOEOR3CFBOFDC}, so instances from this region are most interesting.%
+\item At the so-called phase transition region with~$\frac{m}{n}\approx4.26$, instances become hard for \gls{algoSLS} algorithms\cite{HS2000SAORFROS,DNS2017TCAOEAORSkCF,DNS2015IRBFTOPOEOR3CFBOFDC}, so instances from this region are most interesting.%
 %
 \item<2-> \gls{SATLIB}\cite{HS2000SAORFROS,HS2001STSL} provides satisfiable benchmark instances from the phase transition region~(i.e., the hardest type of instances) for different scales~$n\in20 \cup \{25 i\; \forall i \in \intRange{2}{10}\}$, which is enough to test black-box algorithms.%
 %
@@ -545,7 +545,7 @@
 \begin{frame}%
 \frametitle{Maximum Satisfiability Problem: Baselines}%
 \begin{itemize}%
-\item Traditional incomplete solvers that are the very bottom line against we should compare new idea at least are\only<-1>{\dots}\uncover<2->{:%
+\item Traditional incomplete solvers that are the very bottom line against which we should compare new ideas at least are\only<-1>{\dots}\uncover<2->{:%
 \begin{itemize}%
 %
 \item As black-box baselines, we can use the algorithms already listed for discrete benchmarks.%
@@ -717,7 +717,7 @@
 \begin{frame}%
 \frametitle{Traveling Salesperson Problem: Benchmarks}%
 \begin{itemize}%
-\item The commone benchmark instances for the \glsShort{optTSP} can be obtained from\only<-1>{\dots}\uncover<2->{:%
+\item The common benchmark instances for the \glsShort{optTSP} can be obtained from\only<-1>{\dots}\uncover<2->{:%
 \begin{itemize}%
 %
 \item \gls{TSPLib} with 110~symmetric instances with scales~$\scale\in\intRange{14}{85\decSep900}$ and 19~asymmetric instances with scales~$\scale\in\intRange{17}{443}$\cite{R2016T,R1991ATSPL}.%
@@ -758,7 +758,7 @@
 \item<5-> Especially: \glsShort{algoLKH} run in an \glsShort{algoMA}-fashion with \glsShort{algoGPX} as binary operator as proposed by \textcite{THW2018ERITLKHTSH}.%
 %
 \item<6-> \gls{Concorde}, an exact solver for the \gls{optTSP} by \citeauthor{ABCC2006TTSPACS}~\bracketCite{C1997CTS,ABCC2006TTSPACS,C2012IPOTTSMATLOC}, which even solved the largest instance of \gls{TSPLib}~(with 85\decSep900~cities) to optimality!\uncover<6->{ %
-(This algorithm uses \glsShort{algoLK}-style algorithms methods like \glsShort{algoLKH} to find its starting point.)%
+(This algorithm uses \glsShort{algoLK}-style heuristics such as \glsShort{algoLKH} to obtain an initial upper bound.)%
 }%
 %
 \end{itemize}%
@@ -785,7 +785,7 @@
 %
 \item<6-> The \glsShort{optQAP} has applications such as building layout\cite{E1977HLAAQAP,CNTSA2021HLDRAAQAPWGD,KP1978CALD}, keyboard layout\cite{BO1977EVSMQZ}, circuit design\cite{EW1990OSOSTFSM}, wiring\cite{S1961TBWPAPA}, and scheduling\cite{S2011SISBSMSWST}.%
 %
-\item<7-> The \glsShort{optQAP} is \npComplete\cite{SGA1976PCAP,DPST2006MFHOSATSEAGAACMACS} and even among this problem class, is considered as particularly hard for \glspl{metaheuristic}\cite{LdABNHQ2007ASFTQAP,BAP2015MAFTQAPPAC,S2006ILSFTQAP,BCPP1998TQAP}.%
+\item<7-> The \glsShort{optQAP} is \npHard\cite{SGA1976PCAP,DPST2006MFHOSATSEAGAACMACS} and even among this problem class, is considered as particularly hard for \glspl{metaheuristic}\cite{LdABNHQ2007ASFTQAP,BAP2015MAFTQAPPAC,S2006ILSFTQAP,BCPP1998TQAP}.%
 %
 \end{itemize}%
 %
@@ -853,7 +853,7 @@ then it goes for 10s to machine~0\only<13->{{\dots} {\dots}and so on}.%
 }}%
 %
 \item<14-> The goal is to find the assignment of jobs to machines with the smallest possible makespan, i.e., the schedule~(\gls{ganttChart}\cite{W2003GCACA,K2000SORCP}) that finishes the fastest.%
-\item<15-> The \glsShort{optJSSP} is a \npHard\cite{LLRK1981RDIDSASAS,LLRKS1993SASAAC,CPW1998AROMSCAAA}.
+\item<15-> The \glsShort{optJSSP} is \npHard\cite{LLRK1981RDIDSASAS,LLRKS1993SASAAC,CPW1998AROMSCAAA}.
 \end{itemize}%
 %
 %
@@ -882,7 +882,7 @@ then it goes for 10s to machine~0\only<13->{{\dots} {\dots}and so on}.%
 \item<5-> And we know how to search in a space of permutations\dots%
 \item<6-> \alert{Idea} by \textcite{GTK1994SJSSPBGA}, \citeauthor{B1995AGPATJSSWGA}~\bracketCite{B1995AGPATJSSWGA,BMK1996OPRFSP}, and \textcite{SIS1997NESFSJSPBGA}:\uncover<7->{%
 \begin{itemize}%
-\item The search space~\searchSpace\ corresponds of permutations with repetitions~\sespel, where each of the \jsspJobs~job~IDs appears \jsspMachines~times, i.e., the problem scale is~$\scale=\jsspJobs*\jsspMachines$.%
+\item The search space~\searchSpace\ corresponds to permutations with repetitions~\sespel, where each of the \jsspJobs~job~IDs appears \jsspMachines~times, i.e., the problem scale is~$\scale=\jsspJobs*\jsspMachines$.%
 \item<8-> The solution space~\solutionSpace\ is the set of correct \glspl{ganttChart}~\solution.%
 \item<9-> A decoding function~$\decode:\searchSpace\mapsto\solutionSpace$ is designed that constructs a \gls{ganttChart}~$\solution=\decodeb{\sespel}$ from such a permutation~\sespel.%
 \item<10-> Then we can use the algorithms and operators we already know\dots%
@@ -934,7 +934,7 @@ then it goes for 10s to machine~0\only<13->{{\dots} {\dots}and so on}.%
 \alert<7>{\instFormat{yn}}\cite{YN1992AGAATLSJSI}.%
 %
 \only<-4>{%
-\item<2-> Their data can be found (sometimes partially) in several repositories in the Internet, such as\uncover<2->{%
+\item<2-> Their data can be found (sometimes partially) in several repositories on the Internet, such as\uncover<2->{%
 \begin{itemize}%
 \item the \gls{ORLib} managed by~\textcite{B1990OLDTPBEM,B1990WTOL} \citeurl{B1990WTOL}\uncover<3->{,}%
 \item<3-> \citeauthor{S2019JSSPH}'s page \citeurl{S2019JSSPH}\uncover<4->{, or}%
@@ -992,7 +992,7 @@ and we want to pack them into rectangular bins without overlap such that their e
 %
 \item<6-> The problem is closely related to the 2D\nobreakdashes-\gls{optCSP}, where the goal is to cut rectangles from larger rectangles\dots%
 %
-\item<7-> It has many practical applications, e.g., in cutting~(wood, glas)\cite{LMV2002RAOTDBPP}, packing~(transportation, warehouse)\cite{LMV2002RAOTDBPP}, newspaper page layout\cite{SH2008ALOPNP}, as well as in scheduling and build formation in additive manufacturing\cite{PSTM2024SIORAMSNASOOAMSMTT,LZ2018SBPMSWTDBPC}.%
+\item<7-> It has many practical applications, e.g., in cutting~(wood, glass)\cite{LMV2002RAOTDBPP}, packing~(transportation, warehouse)\cite{LMV2002RAOTDBPP}, newspaper page layout\cite{SH2008ALOPNP}, as well as in scheduling and build formation in additive manufacturing\cite{PSTM2024SIORAMSNASOOAMSMTT,LZ2018SBPMSWTDBPC}.%
 %
 \end{itemize}%
 %
@@ -1068,7 +1068,7 @@ and we want to pack them into rectangular bins without overlap such that their e
 \item The standard benchmark set in this field is \gls{2DPackLib}\cite{IdLMM20222ATDCAPL,IdLMM20212}, which can be found at \citeurl{IdLMM20212}.\uncover<2->{%
 \begin{itemize}%
 \item 10~instances of type \instFormat{beng}\cite{B1982PRPAHA} with 20 and 200~items\uncover<3->{,}%
-\item<3-> 10~\instFormat{class} instance sets\cite{BW1987TDFBPA,MV1998ESOTTDFBPP} with 5~group of 10~instances each, with up to 100~items\uncover<4->{, and}%
+\item<3-> 10~\instFormat{class} instance sets\cite{BW1987TDFBPA,MV1998ESOTTDFBPP} with 5~groups of 10~instances each, with up to 100~items\uncover<4->{, and}%
 \item<4-> the \instFormat{A} instance set\cite{MAVdC2010AFMFTTDGCSP} offers 43~instances with 13~to 809~items.%
 \end{itemize}}%
 %
@@ -1137,8 +1137,8 @@ It has only 4~interesting instances, with bin sizes $5\times4$ for $\scale=3$, \
 \item<2-> In a real-world \gls{optJSSP}, there may be transportation times for material between machines, which may even be job-specific.%
 \item<3-> In a real-world \gls{optMaxSAT}, the clauses may have different weights, i.e., some may be more important than others.%
 \item<4-> And so on.%
-\item<5-> Such special problems can often still be tackled with \gls{metaheuristic}, which often are the best methods for them.%
-\item<6-> If you understand these concepts, then you can tackle basically \emph{any} problem occuring in management, logistics, warehousing, planning, scheduling, packing, or even engineering.%
+\item<5-> Such special problems can often still be tackled with \glspl{metaheuristic}, which often are the best methods for them.%
+\item<6-> If you understand these concepts, then you can tackle basically \emph{any} problem occurring in management, logistics, warehousing, planning, scheduling, packing, or even engineering.%
 \end{itemize}%
 \end{frame}%
 %

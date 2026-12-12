@@ -98,7 +98,7 @@
 %
 \item Finding the globally optimal solution~\globalOptimumOf{\sespel} from the set of all possible solutions~\searchSpace\ is often an \npHard\ problem.%
 %
-\item<2-> Currently, there is no algorithm that can \alert{guarantee} to find the optimal solution of \alert{every instance} of a given \npHard\ problem in a runtime that is not longer than polynomial in the size of the problem~(i.e., existing algorithms may need exponential runtime in the \alert{worst case}).%
+\item<2-> Currently, no algorithm is known that can \alert{guarantee} to find the optimal solution of \alert{every instance} of a given \npHard\ problem in a runtime that is not longer than polynomial in the size of the problem~(i.e., existing algorithms may need exponential runtime in the \alert{worst case}).%
 %
 \item<4-> In other words, if we want to guarantee to find the best possible solution~\globalOptimumOf{\sespel} for all possible instances of a problem, we often cannot really be much faster than testing all possible candidate solutions~$\sespel\in\searchSpace$ in the \alert{worst case}.%
 %
@@ -189,7 +189,7 @@
 \item What we have learned is that different \glspl{metaheuristic} realize the trial-and-error scheme differently.%
 \item<2-> During their selection steps, they all prefer better solutions over worse ones.%
 \item<3-> If they would always and only accept the better solutions, they could get trapped in local optima.%
-\item<4-> So some of them sometimes accept worse solutions, but the probability to choose a better solution is always higher in average.%
+\item<4-> So some of them sometimes accept worse solutions, but the probability to choose a better solution is always higher on average.%
 \item<5-> This is the most fundamental concept of \gls{metaheuristic} optimization:%
 \end{itemize}%
 %
@@ -212,9 +212,9 @@ If you keep accepting better and better solutions, you will get really good solu
 \begin{itemize}%
 \item Research in optimization, \glsFull{ML}, and \glsFull{AI} often use simple problems to test and benchmark algorithms.%
 \item<2-> These allow for many experiments in a short time.%
-\item<3-> We often know the optimal solutions or at lower bounds for the optimal objective values.%
+\item<3-> We often know the optimal solutions or at least lower bounds for the optimal objective values.%
 \item<4-> We can understand the results well.%
-\item<5-> What we want is that algorithms perform similar to our benchmarking results also on actual, real-world problems.%
+\item<5-> What we want is that algorithms perform similarly to our benchmarking results also on actual, real-world problems.%
 \item<6-> \alert{We want invariance properties.}\cite{OAAH2017IGOAAUPVIP,HA2014PDOCSSFTTP,JA2010LLCOTSIMMLEAOMFIRFLPS}%
 \end{itemize}%
 \end{frame}%
@@ -401,7 +401,7 @@ If you keep accepting better and better solutions, you will get really good solu
 \frametitle{Invariance Properties: \gls{optOneMax} Example -- Injection}%
 \parbox{0.415\paperwidth}{%
 \begin{itemize}%
-\item How about I apply an arbitrary injection~$g$ that preserves the location of optimum to~\fn{1} and get~$\fn{7}(x)=g(\fn{1}(x))$?.%
+\item How about I apply an arbitrary injection~$g$ that preserves the location of the optimum to~\fn{1} and get~$\fn{7}(x)=g(\fn{1}(x))$?%
 \item<2-> Expectation: Algorithm performance on~\fn{1} is probably unrelated to performance on~\fn{7}.%
 \item<3-> Neither the \gls{algoEAopo}, \gls{algoSA}, nor the \gls{algoSGA} can deal with this well.%
 \item<4-> Indeed, \alert{no} existing algorithm can deal with this, let alone have some invariance properties with respect to \emph{that}.%
@@ -487,14 +487,14 @@ Indeed, \alert{no} existing algorithm can deal with this, let alone have some in
 \item<5-> Solutions with better objective values are no longer preferred over such with worse objective value.%
 \item<6-> Instead, solutions with less-frequent objective values are preferred.%
 \item<7-> \alert{Algorithms using \gls{algoFFA} are invariant under all injective transformations of the objective function value.}%
-\item<8-> \alert{They perform identical on ALL of the \gls{optOneMax}-based functions from before!}%
+\item<8-> \alert{They perform identically on ALL of the \gls{optOneMax}-based functions from before!}%
 \end{itemize}%
 \end{frame}%
 %
 \begin{frame}[t]%
 \frametitle{Discrete Optimization Theory Benchmarks}%
 \begin{itemize}%
-\item If we use the encounter frequency of objective values as \alert{only} guide for optimization {\dots} can this work?%
+\item If we use the encounter frequency of objective values as \alert{the only} guide for optimization {\dots} can this work?%
 \item<2-> Why should this lead to anything but strange random walks?%
 \item<3-> So we tested it on discrete optimization benchmarks.%
 \end{itemize}%
@@ -506,9 +506,9 @@ Indeed, \alert{no} existing algorithm can deal with this, let alone have some in
 \frametitle{(1+1)~FEA on \gls{optOneMax}}%
 \parbox{0.37\paperwidth}{%
 \begin{itemize}%
-\item As first example, we again take \gls{optOneMax}\cite{M1992HGARWMAH}.%
+\item As a first example, we again take \gls{optOneMax}\cite{M1992HGARWMAH}.%
 \item<2-> The expected runtime of \gls{algoEAopo} on \gls{optOneMax} is in \bigThetab{\scale\ln{\scale}}\cite{DDE2015FBBCTDNGA,M1992HGARWMAH}.%
-\item<3-> The average runtime \gls{algoFEAopo} on \gls{optOneMax} seems to be slower by factor proportional to~\scale, i.e., seems to be in~\bigOb{\scale^2\ln{\scale}}\cite{WWLC2021FFAMOAIUBTOTOFV}.%
+\item<3-> The average runtime of \gls{algoFEAopo} on \gls{optOneMax} seems to be slower by a factor proportional to~\scale, i.e., seems to be in~\bigOb{\scale^2\ln{\scale}}\cite{WWLC2021FFAMOAIUBTOTOFV}.%
 \end{itemize}%
 }%
 %
@@ -522,7 +522,7 @@ Indeed, \alert{no} existing algorithm can deal with this, let alone have some in
 \begin{itemize}%
 \item The \gls{optLeadingOnes} problem maximizes the number of leading \texttt{1} bits in a bit string\cite{W1989TGAASPWRBAORTIB,R1997CPOEA}.%
 \item<2-> The expected runtime of \gls{algoEAopo} on \gls{optLeadingOnes} is in \bigThetab{\scale^2}\cite{DJW2002OTAOTOPOEA}.%
-\item<3-> The average runtime \gls{algoFEAopo} on \gls{optLeadingOnes} seems to be slower by factor proportional to~\scale, i.e., seems to be in~\bigOb{\scale^3}\cite{WWLC2021FFAMOAIUBTOTOFV}.%
+\item<3-> The average runtime of \gls{algoFEAopo} on \gls{optLeadingOnes} seems to be slower by a factor proportional to~\scale, i.e., seems to be in~\bigOb{\scale^3}\cite{WWLC2021FFAMOAIUBTOTOFV}.%
 \end{itemize}%
 }%
 %
@@ -534,9 +534,9 @@ Indeed, \alert{no} existing algorithm can deal with this, let alone have some in
 \frametitle{(1+1)~FEA on \gls{optTwoMax}}%
 \parbox{0.37\paperwidth}{%
 \begin{itemize}%
-\item The \gls{optTwoMax} problem has one local opposite to a global optimum\cite{FQW2018ELDBOAWHTMO,VHGN2002FTTIMEAHSP,ZWWW2026WFFAFTSIFGLS}.%
+\item The \gls{optTwoMax} problem has one local optimum opposite to a global optimum\cite{FQW2018ELDBOAWHTMO,VHGN2002FTTIMEAHSP,ZWWW2026WFFAFTSIFGLS}.%
 \item<2-> An \gls{algoEAopo} has a 50/50 chance to converge to the local or global optimum and thus has an expected runtime in \bigThetab{\scale^{\scale}}.\cite{FQW2018ELDBOAWHTMO,FOSW2009AODPMFGE}%
-\item<3-> The average runtime \gls{algoFEAopo} on \gls{optTwoMax} seems to be in~\bigOb{\scale^2 \ln{\scale}}\cite{WWLC2021FFAMOAIUBTOTOFV}.%
+\item<3-> The average runtime of \gls{algoFEAopo} on \gls{optTwoMax} seems to be in~\bigOb{\scale^2 \ln{\scale}}\cite{WWLC2021FFAMOAIUBTOTOFV}.%
 \end{itemize}%
 }%
 %
@@ -551,7 +551,7 @@ Indeed, \alert{no} existing algorithm can deal with this, let alone have some in
 \begin{itemize}%
 \item The \gls{optTrap} problem basically swaps the global optimum with the worst solution\cite{DJW2002OTAOTOPOEA,NB2003AAOTBOSEAOTF}.%
 \item<2-> An \gls{algoEAopo} will converge to the resulting local optimum and thus have an expected runtime of \bigThetab{\scale^{\scale}}\cite{DJW2002OTAOTOPOEA}.%
-\item<3-> The average runtime \gls{algoFEAopo} on \gls{optTrap} seems to be in~\bigOb{\scale^2 \ln{\scale}}\cite{WWLC2021FFAMOAIUBTOTOFV}.%
+\item<3-> The average runtime of \gls{algoFEAopo} on \gls{optTrap} seems to be in~\bigOb{\scale^2 \ln{\scale}}\cite{WWLC2021FFAMOAIUBTOTOFV}.%
 \end{itemize}%
 }\\%
 \uncover<4->{\begin{itemize}%
@@ -570,11 +570,11 @@ Indeed, \alert{no} existing algorithm can deal with this, let alone have some in
 \begin{itemize}%
 \item The \gls{optJump} problem inserts a deceptive region of~$\omega-1$~bits before the optimum, forcing the algorithm to toggle~$\omega$ bits at once\cite{DJW2002OTAOTOPOEA,FQW2018ELDBOAWHTMO}.%
 \item<2-> An \gls{algoEAopo} will converge to the resulting local optimum and thus have an expected runtime of \bigThetab{\scale^{\omega}+\scale\ln{\scale}}\cite{DJW2002OTAOTOPOEA}.%
-\item<3-> The average runtime \gls{algoFEAopo} on \gls{optJump} seems to \alert{always} be in~\bigOb{\scale^2 \ln{\scale}}\cite{WWLC2021FFAMOAIUBTOTOFV}.%
+\item<3-> The average runtime of \gls{algoFEAopo} on \gls{optJump} seems to \alert{always} be in~\bigOb{\scale^2 \ln{\scale}}\cite{WWLC2021FFAMOAIUBTOTOFV}.%
 \end{itemize}%
 }\\%
 \uncover<4->{\begin{itemize}%
-\item It is \alert{identical} to its performance on \gls{optOneMax} regardless of~$\omega$, because all \glspl{optJump} are an injective transformation of \gls{optOneMax}!%
+\item It is \alert{identical} to its performance on \gls{optOneMax} regardless of~$\omega$, because all \glspl{optJump} are injective transformations of \gls{optOneMax}!%
 \end{itemize}%
 }%
 %
@@ -589,7 +589,7 @@ Indeed, \alert{no} existing algorithm can deal with this, let alone have some in
 \begin{itemize}%
 \item The \gls{optPlateau} problem inserts a neutral region of~$\omega-1$~bits before the optimum, forcing the algorithm to toggle~$\omega$ bits at once\cite{AD2018PRAFP}.%
 \item<2-> An \gls{algoEAopo} has an expected runtime of \bigThetab{\scale^{\omega}} on plateaus\cite{AD2018PRAFP}.%
-\item<3-> The average runtime \gls{algoFEAopo} on \glspl{optPlateau} is slower, again by a factor seemingly proportional in~\scale.%
+\item<3-> The average runtime of \gls{algoFEAopo} on \glspl{optPlateau} is slower, again by a factor seemingly proportional to~\scale.%
 \item<4-> Plateaus remain plateaus under the identity-based fitness assignment FFA.%
 \end{itemize}%
 }%
@@ -672,7 +672,7 @@ Indeed, \alert{no} existing algorithm can deal with this, let alone have some in
 \begin{frame}%
 \frametitle{Applications of FFA}%
 \begin{itemize}%
-\item Often, when some new type of algorithm is designed, one is tempted to pick some special, niche problems as application area.%
+\item Often, when some new type of algorithm is designed, one is tempted to pick some special, niche problems as an application area.%
 \item<2-> Then, the competition is not so high and it's easier to get some good papers out.%
 \item<3-> We did not do this.%
 \item<4-> We picked some of the most popular \npHard\ problems as testbeds.%
@@ -746,7 +746,7 @@ Indeed, \alert{no} existing algorithm can deal with this, let alone have some in
 \vspace{-1em}%
 %
 \begin{itemize}%
-\item Snippet of page~10 of~\bracketCite{WLCW2021SJSSPWUABFGS}~(copyright~ACM).%
+\item Snippet of page~4 of~\bracketCite{WLCW2021SJSSPWUABFGS}~(copyright~ACM).%
 \item Budget:~$2^{30}\approx10^{9}$~\glspl{objFE}%
 \end{itemize}%%
 }%

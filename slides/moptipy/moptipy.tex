@@ -90,7 +90,7 @@
 %
 \item<2-> Information should not be divided over multiple files~(harder to understand~$+$~loss of files?).%
 %
-\item<3-> No more than one run should be stored in one file~(What if experiments fails after first run? What about parallelism?)%
+\item<3-> No more than one run should be stored in one file~(What if an experiment fails after the first run? What about parallelism?)%
 %
 \item<4-> Information should be easy-to-read and easy-to-parse text with a clear and rigid and self-documenting structure.%
 %
@@ -165,7 +165,7 @@
 \item<9-> Different algorithm performance will truly be due to the different decisions that the algorithms make, not a fluke due to different starting points\dots%
 \end{itemize}}%
 %
-\item<10-> Different seeds for different instances avoids always using the same seeds, increases fairness.%
+\item<10-> Different seeds for different instances avoid always using the same seeds, increasing fairness.%
 %
 \end{itemize}%
 \end{frame}%
@@ -189,7 +189,7 @@
 %
 \item<6->[$\mathbf{\Rightarrow}$] We have a clearly defined directory structure for experimental results.%
 %
-\item<7->[$\mathbf{\Rightarrow}$] If the random seeds~\randomSeed\ are generated deterministically, then the same experiment will always yield the exactly same file names and directory structure \emph{and} the file contents will also be the same~(with the exception of stored clock time measurements, of course).%
+\item<7->[$\mathbf{\Rightarrow}$] If the random seeds~\randomSeed\ are generated deterministically, then the same experiment will always yield exactly the same file names and directory structure \emph{and} the file contents will also be the same~(with the exception of stored clock time measurements, of course).%
 %
 \end{itemize}%
 }%
@@ -211,7 +211,7 @@
 %
 \item File creation is atomic on most file systems\only<-1>{.}\uncover<2->{:%
 \begin{itemize}%
-\item Creating a \emph{new} file either succeeds or fails~(e.g., if it already exits).%
+\item Creating a \emph{new} file either succeeds or fails~(e.g., if it already exists).%
 %
 \item<3-> If two processes or threads try to create a new file at the same time, it will succeed for only one process and fail for the other.%
 \end{itemize}%
@@ -223,7 +223,7 @@
 %
 \item<6-> The name and directory location of the files are deterministic and clear~(see previous slide).%
 %
-\item<7-> If this file creation fails~(because the file already exist), we skip the run.%
+\item<7-> If this file creation fails~(because the file already exists), we skip the run.%
 %
 \item<8-> Otherwise, we perform the run, collect all information in memory, and write it to the log file after the run completes.%
 %
@@ -276,7 +276,7 @@
 %
 \item<6-> We share the folder over two or more computers.%
 %
-\item<7-> We start the sane experiment program once for each CPU core in the shared folder on each machine.%
+\item<7-> We start the same experiment program once for each CPU core in the shared folder on each machine.%
 %
 \item<8-> Distributed computing for free!%
 %
@@ -295,7 +295,7 @@
 %
 \item<3-> \moptipy\ ships with a wide range of experiment execution and statistical evaluation tools, including the ability to draw various charts.%
 %
-\item<4-> It also offers implementation and benchmark datasets of many the classical \npHard\ tasks from \glsFull{fieldOR}.%
+\item<4-> It also offers implementation and benchmark datasets of many of the classical \npHard\ tasks from \glsFull{fieldOR}.%
 %
 \item<5-> If you are developing new algorithms, it is quite an ideal testbed to explore your methods!%
 \end{itemize}%

@@ -65,7 +65,7 @@
 %
 \only<-11>{%
 \nonumber\uncover<4->{\nonumber\\\nonumber%
-\aRectangleOfX&={\color{square-color}{\left(13\text{cm}^2\right)}}-2{\color{small-triangle-color}{\left(\tfrac{1}{2}\aX^2\right)}}-2{\color{large-triangle-color}{\left(\tfrac{1}{2}(13\text{cm}-\aX)^2\right)}}%
+\aRectangleOfX&={\color{square-color}{\left(13\text{cm}\right)^2}}-2{\color{small-triangle-color}{\left(\tfrac{1}{2}\aX^2\right)}}-2{\color{large-triangle-color}{\left(\tfrac{1}{2}(13\text{cm}-\aX)^2\right)}}%
 }%
 }%
 %
@@ -139,7 +139,7 @@
 %
 \item<3-> We did computations in multiple steps.%
 %
-\item<4-> Regardless how the previous problem would be parameterized~(say, 16cm instead of 13cm), we could perform the exactly same steps.%
+\item<4-> Regardless of how the previous problem would be parameterized~(say, 16cm instead of 13cm), we could perform exactly the same steps.%
 %
 \item<5-> \alert{Can we always do that?}%
 \end{itemize}%
@@ -402,7 +402,7 @@
 %
 \item<2-> The \pgls{algoAstar} iteratively constructs a solution.%
 %
-\item<3-> It decides next step to test based on a combination of {\color{path-green}{heuristic}} and {\color{path-red}{cost}}.%
+\item<3-> It decides the next step to test based on a combination of {\color{path-green}{heuristic}} and {\color{path-red}{cost}}.%
 %
 \item<4-> In the worst case, it needs to \inQuotes{look} at all intersections~(nodes) and streets~(edges) once.%
 %
@@ -568,7 +568,7 @@ Which is the number of cities in the \glsShort{optTSP}\dots%
 %
 \item<2-> It relies on randomly guessing good tours.%
 %
-\item<3-> If we have \scale~cities, then there are $1*2*3*\dots*(\scale-1)*\scale=\factorial{\scale}$ tours.%
+\item<3-> If we have \scale~cities, then there are $\frac{\factorial{(\scale-1)}}{2}$ distinct undirected tours..%
 %
 \item<5-> Factorial growth~(\factorial{\scale}) is even worse than exponential growth\dots%
 %
@@ -588,7 +588,7 @@ Which is the number of cities in the \glsShort{optTSP}\dots%
 \item<2-> It does not gather any information.%
 \item<3-> It keeps the best tour, but does not use any information inside this tour.%
 \item<4-> Just guessing answers randomly is not a good method.%
-\item<5-> Clearly, seeing millions of tours, we should be able learn \emph{something} and somehow use that to find better tours???%
+\item<5-> Clearly, seeing millions of tours, we should be able to learn \emph{something} and somehow use that to find better tours???%
 \end{itemize}%
 \end{frame}%
 %
@@ -680,7 +680,7 @@ Which is the number of cities in the \glsShort{optTSP}\dots%
 \begin{enumerate}%
 \item We could restart the algorithm at a new starting point after some time.%
 %
-\item<4-> \alert{Or we could sometimes allow it swap more cities in the current tour.}%
+\item<4-> \alert{Or we could sometimes allow it to swap more cities in the current tour.}%
 \end{enumerate}%
 }%
 \end{itemize}%
@@ -722,7 +722,7 @@ Which is the number of cities in the \glsShort{optTSP}\dots%
 \begin{enumerate}%
 \item We could restart the algorithm at a new starting point after some time.%
 %
-\item Or we could sometimes allow it swap more cities in the current tour.%
+\item Or we could sometimes allow it to swap more cities in the current tour.%
 \end{enumerate}%
 %
 \item<2-> \alert{The larger neighborhood of solutions that can be reached in one step makes the search slower, but allows it to escape from local optima.}%
@@ -763,7 +763,7 @@ But we will leave it at what we have seen so far.%
 %
 \item<2-> Current research tries to improve both the speed of algorithms as well as the solution quality.%
 %
-\item<3-> This requires carefully balancing the step-size of algorithms and to develop methods against getting stuck at local optima.%
+\item<3-> This requires carefully balancing the step-size of algorithms and developing methods against getting stuck at local optima.%
 \end{itemize}%
 \end{frame}%
 %

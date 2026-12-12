@@ -124,9 +124,9 @@
 \begin{itemize}%
 \item We begin by developing a tool~\optDv\ that finds the earliest transfer from one object to another one within a given time window~$[\timeSrc,\timeDst]$, given a \dV\nobreakdashes-limit \dVmaxLim.%
 %
-\item<2-> If no such transfer exists, the function returns and error.%
+\item<2-> If no such transfer exists, the function returns an error.%
 %
-\item<3-> We approach this as numerical minimization problem with objective function~\objFunTrans:%
+\item<3-> We approach this as a numerical minimization problem with objective function~\objFunTrans:%
 %
 \end{itemize}%
 %
@@ -143,7 +143,7 @@
 \begin{itemize}
 \item If the transfer at times~$\{t_a,t_b\}$ is infeasible, the positive \dV~value is returned and can further be minimized until~$\dV\leq\dVmaxLim$ is reached.%
 %
-\item<5-> Once we found such transfer, $-1/t_b$~minimizes the arrival time~$t_b$.%
+\item<5-> Once we have found such a transfer, $-1/t_b$~minimizes the arrival time~$t_b$.%
 %
 \item<6-> We use a variety of algorithms, including Nelder\&Mead, BFGS, and CMA\nobreakdashes-ES.%
 %
@@ -158,11 +158,11 @@
 \frametitle{Infeasible Transfers and Preprocessing}%
 \begin{itemize}%
 %
-\item We first assemble a transfer matrix~\transferMatrix\ for each instance, telling us whether we can travel from object to another either \emph{not at all}, with excess velocity change, or with a normal velocity change.%
+\item We first assemble a transfer matrix~\transferMatrix\ for each instance, telling us whether we can travel from one object to another either \emph{not at all}, with excess velocity change, or with a normal velocity change.%
 %%
 \item<2-> The matrices \transferMatrix\ are sparse, most transfers are infeasible!%
 %
-\item<3-> On instance \instS, only 2.8~other objects can be reached with~$\dV\leq\dVmax$ in average!%
+\item<3-> On instance \instS, only 2.8~other objects can be reached with~$\dV\leq\dVmax$ on average!%
 %
 \item<4-> The vast majority of visit sequences will not be feasible, so always using \optDv\ would be a huge waste of runtime\dots%
 %
